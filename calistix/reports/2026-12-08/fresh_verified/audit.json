@@ -1,0 +1,1052 @@
+{
+  "status": "DEVELOPMENT_DIAGNOSTIC_ONLY",
+  "mode": "fresh_inference_then_rescore",
+  "training_added": false,
+  "official_E0": "NOT_RUN",
+  "G3": "NO_GO",
+  "relation_evaluation": "NO_RELATION_GOLD",
+  "denominator_policy": "all 5359 gold entities; no truncation exclusions",
+  "metrics": {
+    "spacy_seed1": {
+      "tp": 3252,
+      "fp": 1562,
+      "fn": 2107,
+      "P": 67.55,
+      "R": 60.68,
+      "micro_F1": 63.93,
+      "macro_F1": 39.56,
+      "per_label": {
+        "location": {
+          "P": 78.71,
+          "R": 82.84,
+          "F1": 80.72,
+          "tp": 536,
+          "fp": 145,
+          "fn": 111,
+          "support": 647
+        },
+        "identity": {
+          "P": 69.51,
+          "R": 65.46,
+          "F1": 67.42,
+          "tp": 595,
+          "fp": 261,
+          "fn": 314,
+          "support": 909
+        },
+        "tool": {
+          "P": 31.49,
+          "R": 33.27,
+          "F1": 32.36,
+          "tp": 171,
+          "fp": 372,
+          "fn": 343,
+          "support": 514
+        },
+        "attack-pattern": {
+          "P": 66.26,
+          "R": 58.41,
+          "F1": 62.08,
+          "tp": 271,
+          "fp": 138,
+          "fn": 193,
+          "support": 464
+        },
+        "malware": {
+          "P": 58.28,
+          "R": 35.87,
+          "F1": 44.41,
+          "tp": 264,
+          "fp": 189,
+          "fn": 472,
+          "support": 736
+        },
+        "vulnerability": {
+          "P": 84.26,
+          "R": 71.65,
+          "F1": 77.45,
+          "tp": 91,
+          "fp": 17,
+          "fn": 36,
+          "support": 127
+        },
+        "threat-actor": {
+          "P": 84.23,
+          "R": 80.94,
+          "F1": 82.55,
+          "tp": 951,
+          "fp": 178,
+          "fn": 224,
+          "support": 1175
+        },
+        "file": {
+          "P": 67.06,
+          "R": 51.84,
+          "F1": 58.48,
+          "tp": 169,
+          "fp": 83,
+          "fn": 157,
+          "support": 326
+        },
+        "url": {
+          "P": 16.67,
+          "R": 100.0,
+          "F1": 28.57,
+          "tp": 1,
+          "fp": 5,
+          "fn": 0,
+          "support": 1
+        },
+        "indicator": {
+          "P": 61.95,
+          "R": 49.65,
+          "F1": 55.12,
+          "tp": 70,
+          "fp": 43,
+          "fn": 71,
+          "support": 141
+        },
+        "ipv4-addr": {
+          "P": 38.46,
+          "R": 55.56,
+          "F1": 45.45,
+          "tp": 5,
+          "fp": 8,
+          "fn": 4,
+          "support": 9
+        },
+        "observed-data": {
+          "P": 14.29,
+          "R": 11.11,
+          "F1": 12.5,
+          "tp": 1,
+          "fp": 6,
+          "fn": 8,
+          "support": 9
+        },
+        "software": {
+          "P": 68.0,
+          "R": 62.2,
+          "F1": 64.97,
+          "tp": 102,
+          "fp": 48,
+          "fn": 62,
+          "support": 164
+        },
+        "network-traffic": {
+          "P": 61.11,
+          "R": 22.45,
+          "F1": 32.84,
+          "tp": 11,
+          "fp": 7,
+          "fn": 38,
+          "support": 49
+        },
+        "infrastructure": {
+          "P": 23.08,
+          "R": 14.29,
+          "F1": 17.65,
+          "tp": 3,
+          "fp": 10,
+          "fn": 18,
+          "support": 21
+        },
+        "domain-name": {
+          "P": 66.67,
+          "R": 50.0,
+          "F1": 57.14,
+          "tp": 10,
+          "fp": 5,
+          "fn": 10,
+          "support": 20
+        },
+        "malware-analysis": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 38,
+          "fn": 11,
+          "support": 11
+        },
+        "campaign": {
+          "P": 16.67,
+          "R": 8.33,
+          "F1": 11.11,
+          "tp": 1,
+          "fp": 5,
+          "fn": 11,
+          "support": 12
+        },
+        "email-addr": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5
+        },
+        "course-of-action": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 3,
+          "fn": 9,
+          "support": 9
+        },
+        "intrusion-set": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 10,
+          "support": 10
+        }
+      },
+      "duplicate_gold_ignored": 0,
+      "duplicate_pred_ignored": 0
+    },
+    "spacy_seed42": {
+      "tp": 3328,
+      "fp": 1676,
+      "fn": 2031,
+      "P": 66.51,
+      "R": 62.1,
+      "micro_F1": 64.23,
+      "macro_F1": 37.69,
+      "per_label": {
+        "identity": {
+          "P": 70.57,
+          "R": 68.32,
+          "F1": 69.42,
+          "tp": 621,
+          "fp": 259,
+          "fn": 288,
+          "support": 909
+        },
+        "location": {
+          "P": 81.04,
+          "R": 81.92,
+          "F1": 81.48,
+          "tp": 530,
+          "fp": 124,
+          "fn": 117,
+          "support": 647
+        },
+        "tool": {
+          "P": 32.21,
+          "R": 35.21,
+          "F1": 33.64,
+          "tp": 181,
+          "fp": 381,
+          "fn": 333,
+          "support": 514
+        },
+        "attack-pattern": {
+          "P": 65.85,
+          "R": 57.76,
+          "F1": 61.54,
+          "tp": 268,
+          "fp": 139,
+          "fn": 196,
+          "support": 464
+        },
+        "malware": {
+          "P": 51.64,
+          "R": 42.66,
+          "F1": 46.73,
+          "tp": 314,
+          "fp": 294,
+          "fn": 422,
+          "support": 736
+        },
+        "vulnerability": {
+          "P": 80.87,
+          "R": 73.23,
+          "F1": 76.86,
+          "tp": 93,
+          "fp": 22,
+          "fn": 34,
+          "support": 127
+        },
+        "threat-actor": {
+          "P": 84.37,
+          "R": 80.85,
+          "F1": 82.57,
+          "tp": 950,
+          "fp": 176,
+          "fn": 225,
+          "support": 1175
+        },
+        "course-of-action": {
+          "P": 12.5,
+          "R": 11.11,
+          "F1": 11.76,
+          "tp": 1,
+          "fp": 7,
+          "fn": 8,
+          "support": 9
+        },
+        "file": {
+          "P": 69.48,
+          "R": 53.07,
+          "F1": 60.17,
+          "tp": 173,
+          "fp": 76,
+          "fn": 153,
+          "support": 326
+        },
+        "ipv4-addr": {
+          "P": 23.81,
+          "R": 55.56,
+          "F1": 33.33,
+          "tp": 5,
+          "fp": 16,
+          "fn": 4,
+          "support": 9
+        },
+        "indicator": {
+          "P": 64.15,
+          "R": 48.23,
+          "F1": 55.06,
+          "tp": 68,
+          "fp": 38,
+          "fn": 73,
+          "support": 141
+        },
+        "url": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "support": 1
+        },
+        "malware-analysis": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 52,
+          "fn": 11,
+          "support": 11
+        },
+        "intrusion-set": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 4,
+          "fn": 10,
+          "support": 10
+        },
+        "software": {
+          "P": 64.47,
+          "R": 59.76,
+          "F1": 62.03,
+          "tp": 98,
+          "fp": 54,
+          "fn": 66,
+          "support": 164
+        },
+        "network-traffic": {
+          "P": 42.86,
+          "R": 24.49,
+          "F1": 31.17,
+          "tp": 12,
+          "fp": 16,
+          "fn": 37,
+          "support": 49
+        },
+        "campaign": {
+          "P": 25.0,
+          "R": 8.33,
+          "F1": 12.5,
+          "tp": 1,
+          "fp": 3,
+          "fn": 11,
+          "support": 12
+        },
+        "email-addr": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5
+        },
+        "domain-name": {
+          "P": 64.71,
+          "R": 55.0,
+          "F1": 59.46,
+          "tp": 11,
+          "fp": 6,
+          "fn": 9,
+          "support": 20
+        },
+        "observed-data": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 9,
+          "support": 9
+        },
+        "infrastructure": {
+          "P": 25.0,
+          "R": 9.52,
+          "F1": 13.79,
+          "tp": 2,
+          "fp": 6,
+          "fn": 19,
+          "support": 21
+        }
+      },
+      "duplicate_gold_ignored": 0,
+      "duplicate_pred_ignored": 0
+    },
+    "spacy_seed2026": {
+      "tp": 3336,
+      "fp": 1681,
+      "fn": 2023,
+      "P": 66.49,
+      "R": 62.25,
+      "micro_F1": 64.3,
+      "macro_F1": 39.63,
+      "per_label": {
+        "identity": {
+          "P": 69.52,
+          "R": 67.99,
+          "F1": 68.74,
+          "tp": 618,
+          "fp": 271,
+          "fn": 291,
+          "support": 909
+        },
+        "location": {
+          "P": 81.1,
+          "R": 82.23,
+          "F1": 81.66,
+          "tp": 532,
+          "fp": 124,
+          "fn": 115,
+          "support": 647
+        },
+        "tool": {
+          "P": 30.99,
+          "R": 35.99,
+          "F1": 33.3,
+          "tp": 185,
+          "fp": 412,
+          "fn": 329,
+          "support": 514
+        },
+        "attack-pattern": {
+          "P": 62.86,
+          "R": 61.64,
+          "F1": 62.24,
+          "tp": 286,
+          "fp": 169,
+          "fn": 178,
+          "support": 464
+        },
+        "malware": {
+          "P": 54.65,
+          "R": 39.13,
+          "F1": 45.61,
+          "tp": 288,
+          "fp": 239,
+          "fn": 448,
+          "support": 736
+        },
+        "vulnerability": {
+          "P": 80.87,
+          "R": 73.23,
+          "F1": 76.86,
+          "tp": 93,
+          "fp": 22,
+          "fn": 34,
+          "support": 127
+        },
+        "threat-actor": {
+          "P": 86.01,
+          "R": 81.11,
+          "F1": 83.49,
+          "tp": 953,
+          "fp": 155,
+          "fn": 222,
+          "support": 1175
+        },
+        "file": {
+          "P": 68.3,
+          "R": 55.52,
+          "F1": 61.25,
+          "tp": 181,
+          "fp": 84,
+          "fn": 145,
+          "support": 326
+        },
+        "domain-name": {
+          "P": 46.88,
+          "R": 75.0,
+          "F1": 57.69,
+          "tp": 15,
+          "fp": 17,
+          "fn": 5,
+          "support": 20
+        },
+        "ipv4-addr": {
+          "P": 25.0,
+          "R": 55.56,
+          "F1": 34.48,
+          "tp": 5,
+          "fp": 15,
+          "fn": 4,
+          "support": 9
+        },
+        "url": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "support": 1
+        },
+        "software": {
+          "P": 68.46,
+          "R": 62.2,
+          "F1": 65.18,
+          "tp": 102,
+          "fp": 47,
+          "fn": 62,
+          "support": 164
+        },
+        "network-traffic": {
+          "P": 68.42,
+          "R": 26.53,
+          "F1": 38.24,
+          "tp": 13,
+          "fp": 6,
+          "fn": 36,
+          "support": 49
+        },
+        "malware-analysis": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 55,
+          "fn": 11,
+          "support": 11
+        },
+        "intrusion-set": {
+          "P": 14.29,
+          "R": 10.0,
+          "F1": 11.76,
+          "tp": 1,
+          "fp": 6,
+          "fn": 9,
+          "support": 10
+        },
+        "campaign": {
+          "P": 20.0,
+          "R": 16.67,
+          "F1": 18.18,
+          "tp": 2,
+          "fp": 8,
+          "fn": 10,
+          "support": 12
+        },
+        "infrastructure": {
+          "P": 15.38,
+          "R": 9.52,
+          "F1": 11.76,
+          "tp": 2,
+          "fp": 11,
+          "fn": 19,
+          "support": 21
+        },
+        "email-addr": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5
+        },
+        "indicator": {
+          "P": 63.04,
+          "R": 41.13,
+          "F1": 49.79,
+          "tp": 58,
+          "fp": 34,
+          "fn": 83,
+          "support": 141
+        },
+        "course-of-action": {
+          "P": 25.0,
+          "R": 11.11,
+          "F1": 15.38,
+          "tp": 1,
+          "fp": 3,
+          "fn": 8,
+          "support": 9
+        },
+        "observed-data": {
+          "P": 33.33,
+          "R": 11.11,
+          "F1": 16.67,
+          "tp": 1,
+          "fp": 2,
+          "fn": 8,
+          "support": 9
+        }
+      },
+      "duplicate_gold_ignored": 0,
+      "duplicate_pred_ignored": 0
+    },
+    "roberta_partial_step250": {
+      "tp": 505,
+      "fp": 1843,
+      "fn": 4854,
+      "P": 21.51,
+      "R": 9.42,
+      "micro_F1": 13.1,
+      "macro_F1": 4.18,
+      "per_label": {
+        "location": {
+          "P": 32.92,
+          "R": 12.21,
+          "F1": 17.81,
+          "tp": 79,
+          "fp": 161,
+          "fn": 568,
+          "support": 647
+        },
+        "threat-actor": {
+          "P": 22.07,
+          "R": 14.89,
+          "F1": 17.78,
+          "tp": 175,
+          "fp": 618,
+          "fn": 1000,
+          "support": 1175
+        },
+        "identity": {
+          "P": 3.2,
+          "R": 0.44,
+          "F1": 0.77,
+          "tp": 4,
+          "fp": 121,
+          "fn": 905,
+          "support": 909
+        },
+        "tool": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 5,
+          "fn": 514,
+          "support": 514
+        },
+        "malware": {
+          "P": 21.49,
+          "R": 28.67,
+          "F1": 24.56,
+          "tp": 211,
+          "fp": 771,
+          "fn": 525,
+          "support": 736
+        },
+        "vulnerability": {
+          "P": 41.94,
+          "R": 10.24,
+          "F1": 16.46,
+          "tp": 13,
+          "fp": 18,
+          "fn": 114,
+          "support": 127
+        },
+        "file": {
+          "P": 19.83,
+          "R": 7.06,
+          "F1": 10.41,
+          "tp": 23,
+          "fp": 93,
+          "fn": 303,
+          "support": 326
+        },
+        "url": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 19,
+          "fn": 1,
+          "support": 1
+        },
+        "indicator": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 31,
+          "fn": 141,
+          "support": 141
+        },
+        "ipv4-addr": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "support": 9
+        },
+        "software": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 164,
+          "support": 164
+        },
+        "network-traffic": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 49,
+          "support": 49
+        },
+        "attack-pattern": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 4,
+          "fn": 464,
+          "support": 464
+        },
+        "email-addr": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5
+        },
+        "domain-name": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 20,
+          "support": 20
+        },
+        "campaign": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "support": 12
+        },
+        "observed-data": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "support": 9
+        },
+        "malware-analysis": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "support": 11
+        },
+        "intrusion-set": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "support": 10
+        },
+        "infrastructure": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 21,
+          "support": 21
+        },
+        "course-of-action": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "support": 9
+        }
+      },
+      "duplicate_gold_ignored": 0,
+      "duplicate_pred_ignored": 0
+    },
+    "union_spacy1_roberta_partial": {
+      "tp": 3361,
+      "fp": 3321,
+      "fn": 1998,
+      "P": 50.3,
+      "R": 62.72,
+      "micro_F1": 55.83,
+      "macro_F1": 35.82,
+      "per_label": {
+        "location": {
+          "P": 66.3,
+          "R": 83.93,
+          "F1": 74.08,
+          "tp": 543,
+          "fp": 276,
+          "fn": 104,
+          "support": 647
+        },
+        "identity": {
+          "P": 61.15,
+          "R": 65.46,
+          "F1": 63.23,
+          "tp": 595,
+          "fp": 378,
+          "fn": 314,
+          "support": 909
+        },
+        "threat-actor": {
+          "P": 55.76,
+          "R": 83.15,
+          "F1": 66.76,
+          "tp": 977,
+          "fp": 775,
+          "fn": 198,
+          "support": 1175
+        },
+        "tool": {
+          "P": 31.2,
+          "R": 33.27,
+          "F1": 32.2,
+          "tp": 171,
+          "fp": 377,
+          "fn": 343,
+          "support": 514
+        },
+        "attack-pattern": {
+          "P": 65.62,
+          "R": 58.41,
+          "F1": 61.8,
+          "tp": 271,
+          "fp": 142,
+          "fn": 193,
+          "support": 464
+        },
+        "malware": {
+          "P": 25.86,
+          "R": 44.16,
+          "F1": 32.61,
+          "tp": 325,
+          "fp": 932,
+          "fn": 411,
+          "support": 736
+        },
+        "vulnerability": {
+          "P": 72.66,
+          "R": 73.23,
+          "F1": 72.94,
+          "tp": 93,
+          "fp": 35,
+          "fn": 34,
+          "support": 127
+        },
+        "file": {
+          "P": 50.98,
+          "R": 55.83,
+          "F1": 53.29,
+          "tp": 182,
+          "fp": 175,
+          "fn": 144,
+          "support": 326
+        },
+        "url": {
+          "P": 4.0,
+          "R": 100.0,
+          "F1": 7.69,
+          "tp": 1,
+          "fp": 24,
+          "fn": 0,
+          "support": 1
+        },
+        "indicator": {
+          "P": 48.61,
+          "R": 49.65,
+          "F1": 49.12,
+          "tp": 70,
+          "fp": 74,
+          "fn": 71,
+          "support": 141
+        },
+        "ipv4-addr": {
+          "P": 38.46,
+          "R": 55.56,
+          "F1": 45.45,
+          "tp": 5,
+          "fp": 8,
+          "fn": 4,
+          "support": 9
+        },
+        "observed-data": {
+          "P": 14.29,
+          "R": 11.11,
+          "F1": 12.5,
+          "tp": 1,
+          "fp": 6,
+          "fn": 8,
+          "support": 9
+        },
+        "software": {
+          "P": 68.0,
+          "R": 62.2,
+          "F1": 64.97,
+          "tp": 102,
+          "fp": 48,
+          "fn": 62,
+          "support": 164
+        },
+        "network-traffic": {
+          "P": 61.11,
+          "R": 22.45,
+          "F1": 32.84,
+          "tp": 11,
+          "fp": 7,
+          "fn": 38,
+          "support": 49
+        },
+        "infrastructure": {
+          "P": 23.08,
+          "R": 14.29,
+          "F1": 17.65,
+          "tp": 3,
+          "fp": 10,
+          "fn": 18,
+          "support": 21
+        },
+        "domain-name": {
+          "P": 58.82,
+          "R": 50.0,
+          "F1": 54.05,
+          "tp": 10,
+          "fp": 7,
+          "fn": 10,
+          "support": 20
+        },
+        "malware-analysis": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 38,
+          "fn": 11,
+          "support": 11
+        },
+        "campaign": {
+          "P": 16.67,
+          "R": 8.33,
+          "F1": 11.11,
+          "tp": 1,
+          "fp": 5,
+          "fn": 11,
+          "support": 12
+        },
+        "email-addr": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5
+        },
+        "course-of-action": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 3,
+          "fn": 9,
+          "support": 9
+        },
+        "intrusion-set": {
+          "P": 0.0,
+          "R": 0.0,
+          "F1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 10,
+          "support": 10
+        }
+      },
+      "duplicate_gold_ignored": 0,
+      "duplicate_pred_ignored": 0
+    }
+  },
+  "overlap": {
+    "train_rows": 14103,
+    "dev_rows": 1385,
+    "dev_gold": 5359,
+    "dev_exact_text_in_train": 0,
+    "dev_case_whitespace_normalized_in_train": 0,
+    "dev_internal_duplicate_text_rows": 0,
+    "original_document_ids_available": false,
+    "near_duplicate_audit": "NOT_RUN"
+  },
+  "union_conflicts": {
+    "SAME_SPAN_DIFFERENT_LABEL": 308,
+    "OVERLAPPING_SPANS": 1108
+  },
+  "majority_status_counts": {
+    "BLOCKED": 1385
+  },
+  "input_sha256": {
+    "spacy_seed1": "91dd025d927829db4cbefd57ab815bd4152e1f42f4a66cd7507c90d906d52367",
+    "spacy_seed42": "34f14782748234255dcab71c46dd6b3ac232d08476798787b915f799a47561f8",
+    "spacy_seed2026": "f667a19241c44495826f9b69c3b8602840b14b280ed9c363214ce08d2613d532",
+    "roberta_partial_step250": "906e767ada97732be267d441210a5a8a0c546ff4f7f689e492cfe4e45f72532f"
+  },
+  "checkpoint_identity_sha256": {
+    "spacy_seed1": "f85a4cbcfc72eeaed022dadbef84502d268c87ad49d9c78b3a6e061e209fcd83",
+    "spacy_seed42": "214e8f3b6595d94bd23561c4b81ca50820e7aff7f5b4a36d22b165c4f3f8d9ef",
+    "spacy_seed2026": "f318c908b9115205d2e9e6e58056396dea8c6a8b61985c83fea59ddb226eda62",
+    "roberta_partial_step250": "b8503bc1632ead8101bda5821b31e834bef05389582aeba014b5bfeb5a736aed"
+  },
+  "dev_sha256": "7869c17378f23cc0ebf5ebc2932f414999ec6db8d8f3074a729e15bf9ee29462",
+  "evaluator_sha256": "b7d164107b2f997772dcdf236a4a7d8182244b5842bfe1a234a062a7cee1a4a6"
+}

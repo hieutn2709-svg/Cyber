@@ -1,0 +1,16 @@
+test_bad_offset_fails (test_research_audit.AuditTests.test_bad_offset_fails) ... ok
+test_duplicate_id_fails (test_research_audit.AuditTests.test_duplicate_id_fails) ... ok
+test_gold_mismatch_fails (test_research_audit.AuditTests.test_gold_mismatch_fails) ... ok
+test_missing_row_fails (test_research_audit.AuditTests.test_missing_row_fails) ... ok
+test_prediction_types_and_substring (test_research_audit.AuditTests.test_prediction_types_and_substring) ... ok
+test_valid_empty_preserved (test_research_audit.AuditTests.test_valid_empty_preserved) ... ok
+test_wrong_text_fails (test_research_audit.AuditTests.test_wrong_text_fails) ... ok
+test_identity_uses_all_model_bytes (test_research_audit.CheckpointTests.test_identity_uses_all_model_bytes) ... ok
+test_missing_checkpoint_fails (test_research_audit.CheckpointTests.test_missing_checkpoint_fails) ... ok
+test_swapped_seed_fails (test_research_audit.RunProvenanceTests.test_swapped_seed_fails) ... ok
+test_wrong_window_fails (test_research_audit.RunProvenanceTests.test_wrong_window_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.004s
+
+OK

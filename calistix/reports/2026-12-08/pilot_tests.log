@@ -1,0 +1,14 @@
+test_alignment_and_truncation (__main__.TestPilot.test_alignment_and_truncation) ... ok
+test_ce (__main__.TestPilot.test_ce) ... ok
+test_decoder (__main__.TestPilot.test_decoder) ... ok
+test_frozen (__main__.TestPilot.test_frozen) ... ok
+test_labels (__main__.TestPilot.test_labels) ... ok
+test_malformed (__main__.TestPilot.test_malformed) ... ok
+test_manifest (__main__.TestPilot.test_manifest) ... ok
+test_metric_full_gold (__main__.TestPilot.test_metric_full_gold) ... ok
+test_partial_mask (__main__.TestPilot.test_partial_mask) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.154s
+
+OK

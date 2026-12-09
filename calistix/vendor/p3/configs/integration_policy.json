@@ -1,0 +1,29 @@
+{
+  "scope": "RESEARCH_DEMO_ONLY",
+  "G3": "NO_GO",
+  "expected_models": [
+    "person1_spacy",
+    "person2_transformer"
+  ],
+  "optional_models": [
+    "person3_crf"
+  ],
+  "majority_minimum_distinct_families": 3,
+  "majority_threshold": "floor(N/2)+1",
+  "weighted_voting": "NOT_ENABLED",
+  "confidence": null,
+  "confidence_status": "UNCALIBRATED",
+  "spacy_window_chars": 2000,
+  "spacy_overlap_chars": 300,
+  "transformer_max_length": 512,
+  "transformer_overlap_tokens": 128,
+  "decoder_policy": {
+    "roberta": "RAW_IDENTITY_V1",
+    "bert": "RAW_IDENTITY_V1",
+    "securebert": "SECUREBERT_LEADING_WHITESPACE_TRIM_V1"
+  },
+  "same_ordinal_disagreement": "REPORT_ONLY",
+  "invalid_identity_or_nonfinite_or_decoded_conflict": "BLOCK",
+  "fusion_overlap": "REPORT_AND_PRESERVE",
+  "offset_unit": "Python Unicode code points, zero-based, end-exclusive"
+}

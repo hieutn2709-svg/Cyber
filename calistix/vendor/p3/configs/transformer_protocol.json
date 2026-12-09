@@ -1,0 +1,162 @@
+{
+  "protocol_version": "T2-N2-2026-11-10-v1.1",
+  "scope": "Tier 2 Transformer NER; 21 labels; no changes to Gold/taxonomy/production",
+  "data": {
+    "train": "data/train.jsonl",
+    "dev": "data/dev.jsonl",
+    "train_sha256": "ba267cd227359e6803eee523d65de2f97de33b92d1a9067afc4503eb9587c863",
+    "dev_sha256": "7869c17378f23cc0ebf5ebc2932f414999ec6db8d8f3074a729e15bf9ee29462",
+    "train_records": 14103,
+    "train_spans": 28912,
+    "dev_records": 1385,
+    "dev_spans": 5359,
+    "original_document_id_available": false,
+    "temporary_evaluator_key": "<source>:<sent_id>",
+    "key_scope": "sentence-level only; not an original document ID"
+  },
+  "evaluator": {
+    "path": "evaluator/tier2_eval_independent.py",
+    "sha256": "b7d164107b2f997772dcdf236a4a7d8182244b5842bfe1a234a062a7cee1a4a6",
+    "matching": "exact set match on (doc_id,start,end,label)",
+    "offset": "zero-based, end-exclusive, Unicode code points",
+    "macro": "mean F1 across labels with Gold support > 0"
+  },
+  "models": [
+    {
+      "name": "roberta",
+      "model_id": "FacebookAI/roberta-base",
+      "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      "expected_position_capacity": 512
+    },
+    {
+      "name": "bert",
+      "model_id": "google-bert/bert-base-cased",
+      "revision": "5532cc56f74641d4bb33641f5c76a55d11f846e0",
+      "expected_position_capacity": 512
+    },
+    {
+      "name": "securebert",
+      "model_id": "cisco-ai/SecureBERT2.0-base",
+      "revision": "dfd18e09f1a0e7b660b2a3fcf4030252c3e08dfa",
+      "model_config_max_position_embeddings": 8192,
+      "model_card_recommended_sensitivity_length": 1024
+    }
+  ],
+  "E0": {
+    "decoder": "Softmax",
+    "max_length": 512,
+    "max_length_includes_special_tokens": true,
+    "stride_overlap": 128,
+    "batch_size": 8,
+    "gradient_accumulation": 1,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "epochs_max": 8,
+    "early_stopping_patience": 3,
+    "seeds": [
+      1,
+      42,
+      2026
+    ],
+    "precision": "fp32",
+    "runs": 9,
+    "checkpoint_selection": "canonical evaluator dev micro entity exact-match F1"
+  },
+  "later_stages": {
+    "securebert_1024": "separate sensitivity experiment; never merge into fair 512-token comparison",
+    "lr_grid": {
+      "values": [
+        1e-05,
+        2e-05,
+        3e-05
+      ],
+      "status": "NOT_OPEN until all 9 E0 runs summarized and group-approved"
+    },
+    "E1_CRf": {
+      "status": "NOT_OPEN until E0/window stable; change decoder only"
+    },
+    "forbidden_until_approval": [
+      "SpanMarker",
+      "weighted_loss",
+      "oversampling",
+      "hard_negatives",
+      "testcase_checkpoint_selection",
+      "testcase_threshold_tuning",
+      "production_overwrite"
+    ]
+  },
+  "baseline": {
+    "assignment_primary_3seed": {
+      "seeds": [
+        1,
+        42,
+        2026
+      ],
+      "micro_f1_mean": 64.15,
+      "micro_f1_sd": 0.2,
+      "macro_f1_mean": 38.96,
+      "macro_f1_sd": 1.1
+    },
+    "handover_expanded_5seed": {
+      "seeds": [
+        1,
+        42,
+        2026,
+        7,
+        13
+      ],
+      "micro_f1_mean": 63.89,
+      "micro_f1_sd": 0.57,
+      "macro_f1_mean": 39.18,
+      "macro_f1_sd": 1.41
+    },
+    "rule": "do not pool the 3-seed and 5-seed tables; publish both unless group lead explicitly selects one primary comparator"
+  },
+  "assignment_id": "T2-P2-2026-11-11",
+  "assignment_status": "DRAFT_AWAITING_PERSON1_APPROVAL",
+  "G1": {
+    "split": "dev",
+    "mentions_total": 5359,
+    "max_lengths": {
+      "roberta": [
+        256,
+        512
+      ],
+      "bert": [
+        256,
+        512
+      ],
+      "securebert": [
+        256,
+        512,
+        1024
+      ]
+    },
+    "stride_tokens": 128,
+    "min_required_outputs": [
+      "g1_coverage_summary.csv",
+      "g1_per_label.csv",
+      "g1_per_length.csv",
+      "g1_per_feature.csv",
+      "tokenizer_manifest.json",
+      "G1_REPORT.md"
+    ]
+  },
+  "G2": {
+    "min_stratified_sample_per_encoder": 120,
+    "same_sample_across_encoders": true,
+    "max_length": 512,
+    "stride_tokens": 128,
+    "full_train_and_dev_representability_required": true,
+    "owner_window": "earliest exact-span window",
+    "other_overlaps": "-100 for all gold-touching tokens"
+  },
+  "G3": {
+    "required_approvals": [
+      "person1_lead",
+      "person3_interface"
+    ],
+    "key_labels": "pre-registered before results",
+    "requires_evidence_sha256": true
+  }
+}

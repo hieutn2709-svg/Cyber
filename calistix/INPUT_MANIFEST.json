@@ -1,0 +1,17 @@
+[
+  {
+    "filename": "01-CALISTIX_TEACHER_HANDOVER_KIT.zip",
+    "bytes": 525710644,
+    "sha256": "f38d388d378f6f1b04c28892c3ee432e7fcab020d8fabfc67e13831e6a0293b6"
+  },
+  {
+    "filename": "P2_DEMO_PILOT_COLAB.ipynb",
+    "bytes": 4701,
+    "sha256": "b9ee1b151d4ed3946849def0c8e69e6b697bf0257a127b884167527ec67e46b0"
+  },
+  {
+    "filename": "P2_DEMO_PILOT_TRAIN_KIT.zip",
+    "bytes": 1172765,
+    "sha256": "c4c53b251ac7f10e86213cd0d855ab1f18d8e4a2c0511ff0d3626ce28275fae4"
+  }
+]

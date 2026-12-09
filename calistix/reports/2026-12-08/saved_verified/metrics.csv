@@ -1,0 +1,6 @@
+configuration,P,R,micro_F1,macro_F1,tp,fp,fn
+spacy_seed1,67.55,60.68,63.93,39.56,3252,1562,2107
+spacy_seed42,66.51,62.1,64.23,37.69,3328,1676,2031
+spacy_seed2026,66.49,62.25,64.3,39.63,3336,1681,2023
+roberta_partial_step250,21.51,9.42,13.1,4.18,505,1843,4854
+union_spacy1_roberta_partial,50.3,62.72,55.83,35.82,3361,3321,1998

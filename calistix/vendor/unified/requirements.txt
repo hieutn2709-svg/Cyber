@@ -1,0 +1,4 @@
+# Tested runtime: Python 3.13 / spaCy 3.8.11 (checkpoint trained 3.8.16; compatibility warning).
+# For strict checkpoint reproducibility, use spaCy==3.8.16 when available.
+spacy>=3.8.11,<3.9
+pytest>=8,<10

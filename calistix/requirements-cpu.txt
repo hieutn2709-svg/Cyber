@@ -1,0 +1,10 @@
+# Versions observed in the 2026-12-08 CPU run; torch CPU wheel via the extra index.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.5
+torch==2.15.0+cpu
+spacy==3.8.11
+transformers==4.57.3
+tokenizers==0.22.1
+huggingface-hub==0.36.0
+safetensors==0.7.0
+pytest==9.2.0

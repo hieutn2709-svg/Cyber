@@ -1,0 +1,54 @@
+{
+  "metrics": {
+    "spacy_seed1": {
+      "P": 67.55,
+      "R": 60.68,
+      "micro_F1": 63.93,
+      "tp": 3252,
+      "fp": 1562,
+      "fn": 2107
+    },
+    "spacy_seed42": {
+      "P": 66.51,
+      "R": 62.1,
+      "micro_F1": 64.23,
+      "tp": 3328,
+      "fp": 1676,
+      "fn": 2031
+    },
+    "spacy_seed2026": {
+      "P": 66.49,
+      "R": 62.25,
+      "micro_F1": 64.3,
+      "tp": 3336,
+      "fp": 1681,
+      "fn": 2023
+    },
+    "roberta_partial_step250": {
+      "P": 21.51,
+      "R": 9.42,
+      "micro_F1": 13.1,
+      "tp": 505,
+      "fp": 1843,
+      "fn": 4854
+    },
+    "union_spacy1_roberta_partial": {
+      "P": 50.3,
+      "R": 62.72,
+      "micro_F1": 55.83,
+      "tp": 3361,
+      "fp": 3321,
+      "fn": 1998
+    }
+  },
+  "overlap": {
+    "train_rows": 14103,
+    "dev_rows": 1385,
+    "dev_gold": 5359,
+    "dev_exact_text_in_train": 0,
+    "dev_case_whitespace_normalized_in_train": 0,
+    "dev_internal_duplicate_text_rows": 0,
+    "original_document_ids_available": false,
+    "near_duplicate_audit": "NOT_RUN"
+  }
+}

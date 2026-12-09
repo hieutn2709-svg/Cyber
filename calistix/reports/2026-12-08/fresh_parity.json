@@ -1,0 +1,18 @@
+{
+  "spacy_seed1": {
+    "byte_identical": true,
+    "rows": 1385
+  },
+  "spacy_seed42": {
+    "byte_identical": true,
+    "rows": 1385
+  },
+  "spacy_seed2026": {
+    "byte_identical": true,
+    "rows": 1385
+  },
+  "roberta_partial_step250": {
+    "all_predictions_and_gold_identical": true,
+    "rows": 1385
+  }
+}

@@ -1,0 +1,1 @@
+P1-DEMO-PILOT-20261125-A (user-supplied approval, 25/11/2026). RoBERTa-base Softmax, seed 1, 2 epochs, max_length 256, LR 2e-5, frozen Train/Dev/21 labels/canonical evaluator, pinned revisions. PILOT_RESEARCH_ONLY; no official E0, G3 remains NO_GO; no CRF, no production. Separate demo experiment. This records the supplied decision, not an independent signature.

@@ -1,0 +1,81 @@
+FRESH SPACY 1
+/workspace/scratch/2e6e3d9a747e/calistix_venv/lib/python3.12/site-packages/spacy/util.py:969: UserWarning: [W095] Model 'en_pipeline' (0.0.0) was trained with spaCy v3.8.16 and may not be 100% compatible with the current version (3.8.11). If you see errors or degraded performance, download a newer compatible model or retrain your custom model with the current spaCy version. For more details and available updates, run: python -m spacy validate
+  warnings.warn(warn_msg)
+{"status": "RESEARCH_ONLY", "backend": "spacy", "count": 1385, "output": "/workspace/scratch/2e6e3d9a747e/calistix_fresh/spacy_seed1.jsonl", "sha256": "91dd025d927829db4cbefd57ab815bd4152e1f42f4a66cd7507c90d906d52367", "production": "NO_GO"}
+FRESH SPACY 42
+/workspace/scratch/2e6e3d9a747e/calistix_venv/lib/python3.12/site-packages/spacy/util.py:969: UserWarning: [W095] Model 'en_pipeline' (0.0.0) was trained with spaCy v3.8.16 and may not be 100% compatible with the current version (3.8.11). If you see errors or degraded performance, download a newer compatible model or retrain your custom model with the current spaCy version. For more details and available updates, run: python -m spacy validate
+  warnings.warn(warn_msg)
+{"status": "RESEARCH_ONLY", "backend": "spacy", "count": 1385, "output": "/workspace/scratch/2e6e3d9a747e/calistix_fresh/spacy_seed42.jsonl", "sha256": "34f14782748234255dcab71c46dd6b3ac232d08476798787b915f799a47561f8", "production": "NO_GO"}
+FRESH SPACY 2026
+/workspace/scratch/2e6e3d9a747e/calistix_venv/lib/python3.12/site-packages/spacy/util.py:969: UserWarning: [W095] Model 'en_pipeline' (0.0.0) was trained with spaCy v3.8.16 and may not be 100% compatible with the current version (3.8.11). If you see errors or degraded performance, download a newer compatible model or retrain your custom model with the current spaCy version. For more details and available updates, run: python -m spacy validate
+  warnings.warn(warn_msg)
+{"status": "RESEARCH_ONLY", "backend": "spacy", "count": 1385, "output": "/workspace/scratch/2e6e3d9a747e/calistix_fresh/spacy_seed2026.jsonl", "sha256": "f667a19241c44495826f9b69c3b8602840b14b280ed9c363214ce08d2613d532", "production": "NO_GO"}
+FRESH ROBERTA PARTIAL 250 STEPS
+ROBERTA 100 /1385 6.5 seconds
+ROBERTA 200 /1385 12.7 seconds
+ROBERTA 300 /1385 22.7 seconds
+ROBERTA 400 /1385 30.6 seconds
+ROBERTA 500 /1385 37.9 seconds
+ROBERTA 600 /1385 45.1 seconds
+ROBERTA 700 /1385 51.7 seconds
+ROBERTA 800 /1385 59.7 seconds
+ROBERTA 900 /1385 66.7 seconds
+ROBERTA 1000 /1385 73.2 seconds
+ROBERTA 1100 /1385 80.8 seconds
+ROBERTA 1200 /1385 89.1 seconds
+ROBERTA 1300 /1385 96.7 seconds
+P2 COMPLETE 102.379465385
+{
+  "metrics": {
+    "spacy_seed1": {
+      "P": 67.55,
+      "R": 60.68,
+      "micro_F1": 63.93,
+      "tp": 3252,
+      "fp": 1562,
+      "fn": 2107
+    },
+    "spacy_seed42": {
+      "P": 66.51,
+      "R": 62.1,
+      "micro_F1": 64.23,
+      "tp": 3328,
+      "fp": 1676,
+      "fn": 2031
+    },
+    "spacy_seed2026": {
+      "P": 66.49,
+      "R": 62.25,
+      "micro_F1": 64.3,
+      "tp": 3336,
+      "fp": 1681,
+      "fn": 2023
+    },
+    "roberta_partial_step250": {
+      "P": 21.51,
+      "R": 9.42,
+      "micro_F1": 13.1,
+      "tp": 505,
+      "fp": 1843,
+      "fn": 4854
+    },
+    "union_spacy1_roberta_partial": {
+      "P": 50.3,
+      "R": 62.72,
+      "micro_F1": 55.83,
+      "tp": 3361,
+      "fp": 3321,
+      "fn": 1998
+    }
+  },
+  "overlap": {
+    "train_rows": 14103,
+    "dev_rows": 1385,
+    "dev_gold": 5359,
+    "dev_exact_text_in_train": 0,
+    "dev_case_whitespace_normalized_in_train": 0,
+    "dev_internal_duplicate_text_rows": 0,
+    "original_document_ids_available": false,
+    "near_duplicate_audit": "NOT_RUN"
+  }
+}

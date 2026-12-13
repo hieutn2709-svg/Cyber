@@ -1,0 +1,683 @@
+{
+  "scope": "INFERENCE_ONLY_DEV_DIAGNOSTIC",
+  "G3": "NO_GO",
+  "official_E0": "NOT_RUN",
+  "run_id": "4bf5628c94d340ebad23f5471cd761e6",
+  "export_sha256": "dbb69b9587d92542bfc2b794197e2b8d308fa4518092b806e2a3f5853095136e",
+  "weights_sha256": "db1f3cf76b92b180ab180bdee2fceb5d96f7a61167abf119b966c678395a86ef",
+  "script_sha256": "f70658b1b2964eb78bbd7d90f3ec99212f137fc1da98d8629fab9b23ef182db3",
+  "model_id": "P2-DEMO-ROBERTA-SOFTMAX-S1-20261125-db1f3cf76b92",
+  "frozen": {
+    "data/train.jsonl": "ba267cd227359e6803eee523d65de2f97de33b92d1a9067afc4503eb9587c863",
+    "data/dev.jsonl": "7869c17378f23cc0ebf5ebc2932f414999ec6db8d8f3074a729e15bf9ee29462",
+    "configs/labels.json": "caf5de7c75d27f05af1d3a36cd45b5e20fd4cf09fcc6c87d43ec6abefda1f459",
+    "evaluator/tier2_eval_independent.py": "b7d164107b2f997772dcdf236a4a7d8182244b5842bfe1a234a062a7cee1a4a6",
+    "scripts/decoder_roberta.py": "6343931aa125096efad6e666bc0304bb85167eda9e3b90911484f6c0cd2bbc5a",
+    "scripts/offset_contract.py": "e9b3bb95d8aea8af93eff9997ed4a5adbc753d2474d545bc1bcbe0d7ff6d876b"
+  },
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3",
+  "tokenizers": "0.22.1",
+  "python": "3.13.18",
+  "limit": 256,
+  "overlap": 128,
+  "content_capacity": 254,
+  "policy": "max-context token index; earlier window wins ties; decode once",
+  "original": {
+    "tp": 1737,
+    "fp": 1422,
+    "fn": 3622,
+    "P": 54.99,
+    "R": 32.41,
+    "micro_F1": 40.78,
+    "macro_F1": 26.64,
+    "per_label": {
+      "location": {
+        "P": 59.44,
+        "R": 33.08,
+        "F1": 42.5,
+        "tp": 214,
+        "fp": 146,
+        "fn": 433,
+        "support": 647
+      },
+      "identity": {
+        "P": 51.43,
+        "R": 33.66,
+        "F1": 40.69,
+        "tp": 306,
+        "fp": 289,
+        "fn": 603,
+        "support": 909
+      },
+      "tool": {
+        "P": 39.37,
+        "R": 34.24,
+        "F1": 36.63,
+        "tp": 176,
+        "fp": 271,
+        "fn": 338,
+        "support": 514
+      },
+      "malware": {
+        "P": 57.51,
+        "R": 39.54,
+        "F1": 46.86,
+        "tp": 291,
+        "fp": 215,
+        "fn": 445,
+        "support": 736
+      },
+      "attack-pattern": {
+        "P": 36.42,
+        "R": 13.58,
+        "F1": 19.78,
+        "tp": 63,
+        "fp": 110,
+        "fn": 401,
+        "support": 464
+      },
+      "vulnerability": {
+        "P": 73.44,
+        "R": 37.01,
+        "F1": 49.21,
+        "tp": 47,
+        "fp": 17,
+        "fn": 80,
+        "support": 127
+      },
+      "threat-actor": {
+        "P": 75.32,
+        "R": 30.13,
+        "F1": 43.04,
+        "tp": 354,
+        "fp": 116,
+        "fn": 821,
+        "support": 1175
+      },
+      "file": {
+        "P": 47.71,
+        "R": 22.39,
+        "F1": 30.48,
+        "tp": 73,
+        "fp": 80,
+        "fn": 253,
+        "support": 326
+      },
+      "ipv4-addr": {
+        "P": 43.75,
+        "R": 77.78,
+        "F1": 56.0,
+        "tp": 7,
+        "fp": 9,
+        "fn": 2,
+        "support": 9
+      },
+      "domain-name": {
+        "P": 50.0,
+        "R": 80.0,
+        "F1": 61.54,
+        "tp": 16,
+        "fp": 16,
+        "fn": 4,
+        "support": 20
+      },
+      "url": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 5,
+        "fn": 1,
+        "support": 1
+      },
+      "indicator": {
+        "P": 63.16,
+        "R": 59.57,
+        "F1": 61.31,
+        "tp": 84,
+        "fp": 49,
+        "fn": 57,
+        "support": 141
+      },
+      "software": {
+        "P": 62.05,
+        "R": 62.8,
+        "F1": 62.42,
+        "tp": 103,
+        "fp": 63,
+        "fn": 61,
+        "support": 164
+      },
+      "network-traffic": {
+        "P": 16.67,
+        "R": 6.12,
+        "F1": 8.96,
+        "tp": 3,
+        "fp": 15,
+        "fn": 46,
+        "support": 49
+      },
+      "observed-data": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 11,
+        "fn": 9,
+        "support": 9
+      },
+      "email-addr": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "support": 5
+      },
+      "campaign": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12,
+        "support": 12
+      },
+      "malware-analysis": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "support": 11
+      },
+      "intrusion-set": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "support": 10
+      },
+      "infrastructure": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 21,
+        "support": 21
+      },
+      "course-of-action": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 9,
+        "support": 9
+      }
+    },
+    "duplicate_gold_ignored": 0,
+    "duplicate_pred_ignored": 0
+  },
+  "window": {
+    "tp": 3042,
+    "fp": 2566,
+    "fn": 2317,
+    "P": 54.24,
+    "R": 56.76,
+    "micro_F1": 55.48,
+    "macro_F1": 32.12,
+    "per_label": {
+      "location": {
+        "P": 64.23,
+        "R": 78.83,
+        "F1": 70.78,
+        "tp": 510,
+        "fp": 284,
+        "fn": 137,
+        "support": 647
+      },
+      "identity": {
+        "P": 48.95,
+        "R": 61.5,
+        "F1": 54.51,
+        "tp": 559,
+        "fp": 583,
+        "fn": 350,
+        "support": 909
+      },
+      "tool": {
+        "P": 33.47,
+        "R": 48.25,
+        "F1": 39.52,
+        "tp": 248,
+        "fp": 493,
+        "fn": 266,
+        "support": 514
+      },
+      "malware": {
+        "P": 46.57,
+        "R": 51.63,
+        "F1": 48.97,
+        "tp": 380,
+        "fp": 436,
+        "fn": 356,
+        "support": 736
+      },
+      "attack-pattern": {
+        "P": 40.99,
+        "R": 25.0,
+        "F1": 31.06,
+        "tp": 116,
+        "fp": 167,
+        "fn": 348,
+        "support": 464
+      },
+      "vulnerability": {
+        "P": 72.41,
+        "R": 66.14,
+        "F1": 69.14,
+        "tp": 84,
+        "fp": 32,
+        "fn": 43,
+        "support": 127
+      },
+      "threat-actor": {
+        "P": 78.45,
+        "R": 68.77,
+        "F1": 73.29,
+        "tp": 808,
+        "fp": 222,
+        "fn": 367,
+        "support": 1175
+      },
+      "file": {
+        "P": 44.49,
+        "R": 30.98,
+        "F1": 36.53,
+        "tp": 101,
+        "fp": 126,
+        "fn": 225,
+        "support": 326
+      },
+      "ipv4-addr": {
+        "P": 41.18,
+        "R": 77.78,
+        "F1": 53.85,
+        "tp": 7,
+        "fp": 10,
+        "fn": 2,
+        "support": 9
+      },
+      "domain-name": {
+        "P": 44.44,
+        "R": 80.0,
+        "F1": 57.14,
+        "tp": 16,
+        "fp": 20,
+        "fn": 4,
+        "support": 20
+      },
+      "url": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 9,
+        "fn": 1,
+        "support": 1
+      },
+      "indicator": {
+        "P": 60.87,
+        "R": 59.57,
+        "F1": 60.22,
+        "tp": 84,
+        "fp": 54,
+        "fn": 57,
+        "support": 141
+      },
+      "software": {
+        "P": 57.14,
+        "R": 75.61,
+        "F1": 65.09,
+        "tp": 124,
+        "fp": 93,
+        "fn": 40,
+        "support": 164
+      },
+      "network-traffic": {
+        "P": 25.0,
+        "R": 10.2,
+        "F1": 14.49,
+        "tp": 5,
+        "fp": 15,
+        "fn": 44,
+        "support": 49
+      },
+      "observed-data": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 12,
+        "fn": 9,
+        "support": 9
+      },
+      "email-addr": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "support": 5
+      },
+      "campaign": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12,
+        "support": 12
+      },
+      "malware-analysis": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "support": 11
+      },
+      "intrusion-set": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "support": 10
+      },
+      "infrastructure": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 21,
+        "support": 21
+      },
+      "course-of-action": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "tp": 0,
+        "fp": 10,
+        "fn": 9,
+        "support": 9
+      }
+    },
+    "duplicate_gold_ignored": 0,
+    "duplicate_pred_ignored": 0
+  },
+  "totals": {
+    "gold": 5359,
+    "clipped": 2462,
+    "recovered": 1307,
+    "other_gains": 2,
+    "lost": 4,
+    "new_fp": 1154,
+    "removed_fp": 10,
+    "before_tp": 1737,
+    "after_tp": 3042,
+    "before_fp": 1422,
+    "after_fp": 2566,
+    "rows": 1385,
+    "windows": 1614,
+    "changed_rows": 19,
+    "rows_with_clipped": 19
+  },
+  "by_source": {
+    "APTNER": {
+      "gold": 4289,
+      "clipped": 2462,
+      "recovered": 1307,
+      "other_gains": 2,
+      "lost": 4,
+      "new_fp": 1154,
+      "removed_fp": 10,
+      "before_tp": 1140,
+      "after_tp": 2445,
+      "before_fp": 753,
+      "after_fp": 1897,
+      "rows": 655,
+      "windows": 884,
+      "changed_rows": 19,
+      "rows_with_clipped": 19
+    },
+    "Attacker": {
+      "gold": 237,
+      "clipped": 0,
+      "recovered": 0,
+      "other_gains": 0,
+      "lost": 0,
+      "new_fp": 0,
+      "removed_fp": 0,
+      "before_tp": 56,
+      "after_tp": 56,
+      "before_fp": 156,
+      "after_fp": 156,
+      "rows": 112,
+      "windows": 112,
+      "changed_rows": 0,
+      "rows_with_clipped": 0
+    },
+    "CyNER": {
+      "gold": 368,
+      "clipped": 0,
+      "recovered": 0,
+      "other_gains": 0,
+      "lost": 0,
+      "new_fp": 0,
+      "removed_fp": 0,
+      "before_tp": 264,
+      "after_tp": 264,
+      "before_fp": 243,
+      "after_fp": 243,
+      "rows": 441,
+      "windows": 441,
+      "changed_rows": 0,
+      "rows_with_clipped": 0
+    },
+    "DNRTI": {
+      "gold": 465,
+      "clipped": 0,
+      "recovered": 0,
+      "other_gains": 0,
+      "lost": 0,
+      "new_fp": 0,
+      "removed_fp": 0,
+      "before_tp": 277,
+      "after_tp": 277,
+      "before_fp": 270,
+      "after_fp": 270,
+      "rows": 177,
+      "windows": 177,
+      "changed_rows": 0,
+      "rows_with_clipped": 0
+    }
+  },
+  "by_length": {
+    "short": {
+      "gold": 2441,
+      "clipped": 0,
+      "recovered": 0,
+      "other_gains": 0,
+      "lost": 0,
+      "new_fp": 0,
+      "removed_fp": 0,
+      "before_tp": 1481,
+      "after_tp": 1481,
+      "before_fp": 1239,
+      "after_fp": 1239,
+      "rows": 1365,
+      "windows": 1365,
+      "changed_rows": 0,
+      "rows_with_clipped": 0
+    },
+    "long": {
+      "gold": 2918,
+      "clipped": 2462,
+      "recovered": 1307,
+      "other_gains": 2,
+      "lost": 4,
+      "new_fp": 1154,
+      "removed_fp": 10,
+      "before_tp": 256,
+      "after_tp": 1561,
+      "before_fp": 183,
+      "after_fp": 1327,
+      "rows": 20,
+      "windows": 249,
+      "changed_rows": 19,
+      "rows_with_clipped": 19
+    }
+  },
+  "groups": {
+    "long": {
+      "original": {
+        "tp": 256,
+        "fp": 183,
+        "fn": 2662,
+        "P": 58.31,
+        "R": 8.77,
+        "micro_F1": 15.25,
+        "macro_F1": 14.4
+      },
+      "window": {
+        "tp": 1561,
+        "fp": 1327,
+        "fn": 1357,
+        "P": 54.05,
+        "R": 53.5,
+        "micro_F1": 53.77,
+        "macro_F1": 45.4
+      }
+    },
+    "short": {
+      "original": {
+        "tp": 1481,
+        "fp": 1239,
+        "fn": 960,
+        "P": 54.45,
+        "R": 60.67,
+        "micro_F1": 57.39,
+        "macro_F1": 34.47
+      },
+      "window": {
+        "tp": 1481,
+        "fp": 1239,
+        "fn": 960,
+        "P": 54.45,
+        "R": 60.67,
+        "micro_F1": 57.39,
+        "macro_F1": 34.47
+      }
+    },
+    "APTNER": {
+      "original": {
+        "tp": 1140,
+        "fp": 753,
+        "fn": 3149,
+        "P": 60.22,
+        "R": 26.58,
+        "micro_F1": 36.88,
+        "macro_F1": 36.13
+      },
+      "window": {
+        "tp": 2445,
+        "fp": 1897,
+        "fn": 1844,
+        "P": 56.31,
+        "R": 57.01,
+        "micro_F1": 56.66,
+        "macro_F1": 46.42
+      }
+    },
+    "Attacker": {
+      "original": {
+        "tp": 56,
+        "fp": 156,
+        "fn": 181,
+        "P": 26.42,
+        "R": 23.63,
+        "micro_F1": 24.94,
+        "macro_F1": 13.54
+      },
+      "window": {
+        "tp": 56,
+        "fp": 156,
+        "fn": 181,
+        "P": 26.42,
+        "R": 23.63,
+        "micro_F1": 24.94,
+        "macro_F1": 13.54
+      }
+    },
+    "CyNER": {
+      "original": {
+        "tp": 264,
+        "fp": 243,
+        "fn": 104,
+        "P": 52.07,
+        "R": 71.74,
+        "micro_F1": 60.34,
+        "macro_F1": 63.78
+      },
+      "window": {
+        "tp": 264,
+        "fp": 243,
+        "fn": 104,
+        "P": 52.07,
+        "R": 71.74,
+        "micro_F1": 60.34,
+        "macro_F1": 63.78
+      }
+    },
+    "DNRTI": {
+      "original": {
+        "tp": 277,
+        "fp": 270,
+        "fn": 188,
+        "P": 50.64,
+        "R": 59.57,
+        "micro_F1": 54.74,
+        "macro_F1": 46.42
+      },
+      "window": {
+        "tp": 277,
+        "fp": 270,
+        "fn": 188,
+        "P": 50.64,
+        "R": 59.57,
+        "micro_F1": 54.74,
+        "macro_F1": 46.42
+      }
+    }
+  },
+  "times": {
+    "replay_seconds": 13.329638000001978,
+    "sliding_seconds": 15.624408884007153
+  },
+  "exact_replay_rows": 1385,
+  "trace_sha256": "b1535e38cc7ab1c82bc49d7d5eae0274d4e8eca956d2fe534aaf8bd58b88530a",
+  "completed_utc": "2026-12-13T15:03:34.343623+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "SHADOW_ONLY",
+  "official_E0": "NOT_RUN",
+  "G3": "NO_GO",
+  "revision": "5532cc56f74641d4bb33641f5c76a55d11f846e0",
+  "script_sha256": "9fa45edda29fe5fa6587deecc364518dab9ba5b33766dc1c34f62f473724965e",
+  "fingerprint": "459ca653b7e142c7d10f69b39d0ac1d1b7f62317fbc1270bb6875faabf4d06ce",
+  "files": {
+    "data/train.jsonl": "ba267cd227359e6803eee523d65de2f97de33b92d1a9067afc4503eb9587c863",
+    "data/dev.jsonl": "7869c17378f23cc0ebf5ebc2932f414999ec6db8d8f3074a729e15bf9ee29462",
+    "configs/labels.json": "caf5de7c75d27f05af1d3a36cd45b5e20fd4cf09fcc6c87d43ec6abefda1f459"
+  },
+  "train": {
+    "rows": 14103,
+    "gold": 28912,
+    "changed_tokens": 14,
+    "changed_rows": 11,
+    "raw_collisions": 0,
+    "shadow_collisions": 0,
+    "raw_pass": 28902,
+    "shadow_pass": 28912,
+    "fixed": 10,
+    "lost": 0,
+    "still_failed": 0
+  },
+  "dev": {
+    "rows": 1385,
+    "gold": 5359,
+    "changed_tokens": 5,
+    "changed_rows": 1,
+    "raw_collisions": 0,
+    "shadow_collisions": 0,
+    "raw_pass": 5356,
+    "shadow_pass": 5359,
+    "fixed": 3,
+    "lost": 0,
+    "still_failed": 0
+  }
+}

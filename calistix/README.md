@@ -1,4 +1,12 @@
-# CaliSTIX research intake 8 December 2026
+# CaliSTIX research
+
+## 13 December 2026: completed pilot and context comparison
+
+The seed-1 RoBERTa pilot finished 3,526 updates on the T4. Its verified export was reused for paired inference on the same 1,385 dev rows. Micro-F1 rose from 40.78 to 55.48 with overlapping windows. The gain was concentrated on long inputs, many containing training text. This is exploratory; G3 remains NO_GO and official E0 has not run.
+
+See the [reproduction guide and results](reports/2026-12-13/README.md), [per-label counts](reports/2026-12-13/per_label.csv) and [working paper section](paper/context_coverage_results.md). **Do not start a new training run to replay this comparison.** The 250-step checkpoint below belongs to the earlier handover.
+
+## Historical intake: 8 December 2026
 
 This directory versions source code from the three user-supplied inputs and records experiments executed on 8 December 2026. It is separate from the repository's older CyberEntRel and CTI Q2 experiments. Do not compare their metrics directly.
 
@@ -32,17 +40,17 @@ python calistix/scripts/run_fresh.py --workspace /path/to/calistix_work --output
 
 Tests and execution evidence are under `reports/2026-12-08/`. Full predictions contain source text and are kept in the run output directory; committed metrics include input hashes and the exact denominator.
 
-## Complete the RoBERTa pilot on GPU
+## Training instructions for a separate pilot only
 
-Recommended: open [P2_GPU_RUN_ALL.ipynb in Colab](https://colab.research.google.com/github/hieutn2709-svg/Cyber/blob/calistix-research-20261209/calistix/P2_GPU_RUN_ALL.ipynb), select T4 GPU, and Run all. The notebook downloads the hash-pinned training kit from this branch; no manual ZIP upload is needed. It requires your Drive authorization to save checkpoints. This wrapper only changes asset loading and the run output directory; the extracted training code and protocol remain byte-identical.
+For a separate, explicitly planned training run with a new output directory, open [P2_GPU_RUN_ALL.ipynb in Colab](https://colab.research.google.com/github/hieutn2709-svg/Cyber/blob/calistix-research-20261209/calistix/P2_GPU_RUN_ALL.ipynb), select T4 GPU, and Run all. The notebook downloads the hash-pinned training kit from this branch; no manual ZIP upload is needed. It requires your Drive authorization to save checkpoints. This wrapper only changes asset loading and the run output directory; the extracted training code and protocol remain byte-identical.
 
 The unchanged original notebook is also retained:
 
 Open `P2_DEMO_PILOT_COLAB.ipynb` in Google Colab. Select T4 GPU, choose Run all, upload the original small `P2_DEMO_PILOT_TRAIN_KIT.zip`, and mount Drive. The notebook verifies the source and trains the supplied seed-1, two-epoch, 256-token pilot. This starts a new pilot from the pinned pretrained base unless resuming a matching run created by that notebook. The partial handover has model weights, not a verified optimizer/scheduler resume state; do not treat it as a resumable 250-step training checkpoint.
 
-Return `STATUS.json` and the resulting `P2_TRANSFORMER_NER_INTEGRATION_READY.zip` for the next comparison. A successful pilot does not automatically authorize or certify official E0/production integration.
+Keep `STATUS.json`, `RUN_IDENTITY.json` and `P2_TRANSFORMER_NER_INTEGRATION_READY.zip` together. A successful pilot does not automatically authorize or certify official E0/production integration.
 
-## Interpretation
+## Interpretation of the 8 December audit
 
 - Frozen corpus: 14,103 train rows; 1,385 dev rows; all 5,359 dev entities retained in scoring.
 - spaCy uses full sentences; this partial RoBERTa uses right truncation at 256 tokens. These diagnostics are not an equal-context model superiority experiment.

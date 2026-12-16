@@ -1,5 +1,7 @@
 # CaliSTIX: paired development audit, 13 December 2026
 
+[Phiếu đối chiếu G3 và phương án kiểm thử độc lập (16/12/2026)](G3_REVIEW_VI.md)
+
 This is an inference experiment on a **completed pilot**, not a new training run or an independent test. Run `4bf5628c94d340ebad23f5471cd761e6` used RoBERTa-base + softmax, seed 1, two epochs, 3,526 updates, and no skipped batches. We verified the final weights and export against the run status before loading the model. Replaying the original truncation policy matched every archived prediction list (1,385/1,385).
 
 | Dev policy | TP | FP | FN | Precision | Recall | Micro-F1 | Macro-F1 |

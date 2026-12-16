@@ -1,0 +1,61 @@
+{
+  "control": {
+    "texts": 64,
+    "multiple_windows": 32,
+    "include_native_pass": 0,
+    "include_project_pass": 64,
+    "exclude_native_pass": 64,
+    "exclude_project_pass": 0
+  },
+  "scope": "POST_HOC_BOUNDARY_AUDIT",
+  "annotations_accessed_external": false,
+  "official_E0": false,
+  "outside": {
+    "backspaces": 0,
+    "joiners": 0,
+    "bert_changes": 0,
+    "bert_windows": 268,
+    "securebert_windows": 232,
+    "pure_space_ordinals": 3310,
+    "pure_space_window_tokens": 4265,
+    "reports_with_spaces": 34,
+    "reports": 34
+  },
+  "observed": {
+    "added_outside": 6,
+    "outside_adjacent_gold": 0,
+    "added_inside": 13
+  },
+  "bert_exact_train_row_inside_target_at_same_span": [
+    [
+      "H009",
+      "H003",
+      "train"
+    ],
+    [
+      "H010",
+      "H004",
+      "train"
+    ],
+    [
+      "H011",
+      "H005",
+      "train"
+    ],
+    [
+      "H006",
+      "H013",
+      "dev"
+    ],
+    [
+      "H007",
+      "H014",
+      "dev"
+    ],
+    [
+      "H008",
+      "H015",
+      "dev"
+    ]
+  ]
+}

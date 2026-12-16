@@ -1,0 +1,34 @@
+{
+  "purpose": "EXPLORATORY_AFTER_PILOT",
+  "allow_training": false,
+  "human_approval": false,
+  "context_codepoints_per_side": 132,
+  "semantic_review": {
+    "labels": "kit/configs/labels.json",
+    "abstention": "uncertain",
+    "votes": [
+      "A",
+      "B",
+      "C"
+    ],
+    "rule": "Use a type only with two or more non-low votes for that same concrete type. All three confident votes in agreement form the strict subset. Otherwise preserve the uncertainty status. Confidence is a reader self-assessment, not a probability.",
+    "repeat_policy": "Check identical split/key/offset spans for discordant decisions. Never count the same target twice in rescoring.",
+    "reviewed": "Post hoc conservative filter: C rereads non-unanimous records with the votes visible. Retain a two-vote type only if C concurs on reread. Do not count rereading as another vote.",
+    "additional_context": "Unresolved cases go to D/E with up to 600 characters on each side for diagnosis only. They do not enter the pilot reference perturbations."
+  },
+  "analysis": {
+    "scope": "dev sensitivity, not model selection",
+    "perturb_only": "287 exact-boundary conflicts",
+    "fallback": "Keep original dev references at all other positions and unresolved positions.",
+    "references": [
+      "original",
+      "unanimous_only",
+      "reviewed",
+      "two_or_more",
+      "train_type",
+      "boundary_only"
+    ],
+    "independence": "Three isolated AI readings from the same model family, not human adjudication or an estimate of truth."
+  },
+  "external": "Compare semantic grouping of two AI readers. Use transitive union of proposed links to keep related reports together for provisional planning. Flag disagreements. Do not open test annotations or score the external set."
+}

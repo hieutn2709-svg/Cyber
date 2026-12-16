@@ -46,11 +46,34 @@ All 19 rows with changed predictions were among the 30 containing a training pas
 
 We also compared annotation consistency by translating training offsets to their location inside the matched development text and taking the union of projected typed spans. We counted each development mention once, prioritizing an exact typed match, then an exact boundary match with a different type, then any partial overlap. Of 2,203 enclosed development mentions, 1,717 had an identical annotation in the training text, 287 had the same boundaries but a different type, 34 had only partial overlap and 165 had no overlapping annotation. Of the 287 disagreements, 221 paired a training *tool* label with a development *malware* label, and 61 paired training *malware* with development *file*. These comparisons identify possible differences in annotation policy. They do not establish which label is correct.
 
+## How much can the 287 type disputes explain?
+
+We separated disagreement over entity type from disagreement over whether a span should exist. The 287 conflicting development mentions occurred in just 18 rows. We presented each marked span, up to 132 characters of context on each side, and the 21 admissible types to three separate AI readers from the same model family. We withheld corpus labels and model predictions. Readers could abstain. On this subset, pairwise agreement on the initial response, treating abstention as a category, ranged from 93.03% to 95.82%. Correlated model errors, repeated terms and selection of disputed spans preclude interpreting these percentages as human agreement or accuracy.
+
+We retained 250 unanimous type proposals with at least medium self-rated confidence from each reader. For the remainder, we required two such votes for a type and confirmation on rereading by the third reader (C), who then saw the initial votes. This rereading was not a fourth vote. Seventeen further proposals met the rule. Of 267 retained types, 99 matched the development label, 99 the training label, and 69 neither. We preserved 20 unresolved development labels. The two additional context reviews of unresolved cases were diagnostic only. We did not use any of the other review panels to change the reference.
+
+| Reference convention | Types changed | Prefix micro-F1 | Window micro-F1 | Difference (pp) |
+|---|---:|---:|---:|---:|
+| Original development labels | 0 | 40.78 | 55.48 | +14.70 |
+| Unanimous proposals only | 154 | 40.90 | 56.11 | +15.21 |
+| Proposals after rereading | 168 | 40.90 | 56.10 | +15.20 |
+| Training type at every disputed span | 287 | 40.60 | 55.07 | +14.47 |
+
+These [post hoc perturbations](../reports/2026-12-16/ai_review/scores.csv) change the scoring reference only. The reviewed alternative added five prefix and 34 window true positives without changing a single prediction. We retained the original scores for model reporting.
+
+We also computed an exact bound that requires no trust in the AI labels. The number of reference spans and predictions is fixed. Consequently, each policy's micro-F1 in percentage points is 200 times its true positive count divided by the sum of the reference and prediction counts. At a disputed span with proposed type t, its contribution to the paired difference is 200 times the window match indicator divided by 10,967, minus 200 times the prefix match indicator divided by 8,518. Both indicators use the **same** type t. With unique boundaries within each row and independent type choices, the smallest and largest joint differences are the sums of the respective per-span extrema plus the fixed contribution of all remaining spans.
+
+Restricting each choice to the two source labels gave a range of **+13.45 to +15.72 points**. Allowing any of the 21 types gave **+13.43 to +16.01 points**; only 154 of the 287 positions could affect the difference. We reconstructed the four endpoint assignments and checked them with the original scorer. These are deterministic limits on a specific source of error, not confidence intervals. They do not cover missing entities, boundary changes, retraining, or cross-split leakage. The improvement on this split cannot be explained solely by the 287 type disputes.
+
 ## Reproducibility and future evaluation
 
 Replaying the archived tokenizers reproduced 37,513 mention–configuration observations (5,359 mentions across seven configurations). At a length of 512, a single prefix covered 3,280, 3,232 and 3,266 references for RoBERTa, BERT and SecureBERT, respectively. Overlapping windows yielded exact boundaries for 5,359, 5,356 and 5,359 references. Neither coverage nor BIO reconstruction measures prediction quality. The same stratified 120 development mentions passed for all three tokenizers, but none of the historical failures occurred in this sample. Full-corpus checks are therefore necessary.
 
 We identified 34 candidate reports in the plain-text test directory of [AnnoCTR (Lange et al., 2024)](https://aclanthology.org/2024.lrec-main.103/). The [pinned inventory](../reports/2026-12-16/external_inputs.json) covers this directory alone. Each report exceeded 510 content tokens. We found no exact 80-character substring or ten consecutive normalized alphanumeric tokens in common with an individual CaliSTIX training or development row. Fourteen within-corpus pairs shared ten-token sequences. These reports remain candidates pending provenance review, annotation harmonization and a fixed evaluation protocol. We did not open the test labels or score this collection.
+
+All three BERT development boundary failures occurred in passages containing the corresponding training rows. On 64 [constructed controls](../reports/2026-12-16/ai_review/controls/controls.json), the proposed offset extension exactly recovered all 64 targets when an invisible character was defined to belong to the span. On the identical strings with visible-only boundaries it recovered none; native offsets showed the reverse. These paired fixtures test annotation conventions, not their prevalence. None of the 34 candidate reports contained either target character, so that collection cannot resolve the convention.
+
+Two AI reviews proposed three common report links. Two of these pairs shared no normalized ten-token sequence. We provisionally grouped the 34 reports into 28 blocks by taking the union of both readers' links, with seven reports in disputed blocks. The result illustrates why a string-overlap screen alone cannot establish event independence. No external predictions or labels were used.
 
 ## Implications
 

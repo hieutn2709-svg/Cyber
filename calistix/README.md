@@ -1,5 +1,9 @@
 # CaliSTIX research
 
+## 16 December 2026: masked AI review and exact sensitivity bounds
+
+[Read the audit](reports/2026-12-16/ai_review/README.md) · [Working paper](paper/context_coverage_results.md). Three AI readers made 1,269 first-pass decisions across 423 form entries. The reviewed alternative changes 168 of 5,359 dev types, without editing the corpus or refitting the model. Over all joint assignments of 21 types to the 287 disputed spans, the window-minus-prefix difference stays between +13.43 and +16.01 micro-F1 points for these fixed predictions. This bound does not address text leakage, annotation omissions or external validity. The original evaluation stands. No human signature, G3 clearance, E0 training or new holdout score is implied.
+
 ## 16 December 2026: evidence recovery and sensitivity analysis
 
 The 17 November backup contained G0 receipts, G1 detail and a shared 120-mention G2 sample. [Offline replay and reviewer packet](reports/2026-12-16/README.md) supersedes the earlier inventory of missing evidence. The verified sample missed all historical failures. All 19 changed dev rows contained training passages. Removing whole flagged rows also removes practically all long inputs. We screened 34 external report texts without opening their labels or computing scores. **G3 NO_GO; E0 not started.**

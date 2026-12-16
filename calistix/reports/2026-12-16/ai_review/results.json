@@ -1,0 +1,265 @@
+{
+  "E0_runs": 0,
+  "G3": "NO_GO",
+  "blind_sha256": "f21eae107a11a6d89ee21dbee3a16cdf6c268cfafde4ef392d80cd8a945289dc",
+  "entities": {
+    "H": {
+      "agreement": {
+        "AB": {
+          "kappa": 1.0,
+          "n": 16,
+          "observed": 1.0,
+          "same": 16
+        },
+        "AC": {
+          "kappa": 1.0,
+          "n": 16,
+          "observed": 1.0,
+          "same": 16
+        },
+        "BC": {
+          "kappa": 1.0,
+          "n": 16,
+          "observed": 1.0,
+          "same": 16
+        }
+      },
+      "counts": {
+        "UNANIMOUS": 16,
+        "other_original": 2,
+        "same_original": 14
+      },
+      "labels": {
+        "file": 1,
+        "identity": 11,
+        "software": 2,
+        "threat-actor": 2
+      },
+      "rows": 16
+    },
+    "L": {
+      "agreement": {
+        "AB": {
+          "kappa": 0.9428,
+          "n": 287,
+          "observed": 0.9582,
+          "same": 275
+        },
+        "AC": {
+          "kappa": 0.9292,
+          "n": 287,
+          "observed": 0.9477,
+          "same": 272
+        },
+        "BC": {
+          "kappa": 0.9054,
+          "n": 287,
+          "observed": 0.9303,
+          "same": 267
+        }
+      },
+      "counts": {
+        "CONTESTED": 3,
+        "INSUFFICIENT": 17,
+        "SUPPORTED": 17,
+        "UNANIMOUS": 250,
+        "neither_source": 69,
+        "other_original": 168,
+        "same_original": 99,
+        "same_train": 99
+      },
+      "labels": {
+        "attack-pattern": 14,
+        "file": 27,
+        "identity": 7,
+        "infrastructure": 12,
+        "malware": 121,
+        "software": 16,
+        "tool": 70,
+        "uncertain": 20
+      },
+      "rows": 287
+    },
+    "R": {
+      "agreement": {
+        "AB": {
+          "kappa": 0.8937,
+          "n": 120,
+          "observed": 0.9,
+          "same": 108
+        },
+        "AC": {
+          "kappa": 0.8765,
+          "n": 120,
+          "observed": 0.8833,
+          "same": 106
+        },
+        "BC": {
+          "kappa": 0.8671,
+          "n": 120,
+          "observed": 0.875,
+          "same": 105
+        }
+      },
+      "counts": {
+        "CONTESTED": 3,
+        "INSUFFICIENT": 17,
+        "SUPPORTED": 10,
+        "UNANIMOUS": 90,
+        "other_original": 34,
+        "same_original": 66
+      },
+      "labels": {
+        "attack-pattern": 10,
+        "campaign": 6,
+        "course-of-action": 4,
+        "domain-name": 7,
+        "email-addr": 4,
+        "file": 4,
+        "identity": 6,
+        "indicator": 3,
+        "infrastructure": 1,
+        "ipv4-addr": 7,
+        "location": 6,
+        "malware": 7,
+        "malware-analysis": 2,
+        "network-traffic": 7,
+        "observed-data": 2,
+        "software": 9,
+        "threat-actor": 7,
+        "tool": 2,
+        "uncertain": 20,
+        "url": 2,
+        "vulnerability": 4
+      },
+      "rows": 120
+    },
+    "panel_rows": 423,
+    "repeat_groups": [
+      [
+        "L060",
+        "R069"
+      ],
+      [
+        "L152",
+        "R086"
+      ],
+      [
+        "L188",
+        "R029"
+      ],
+      [
+        "L197",
+        "R109"
+      ],
+      [
+        "H001",
+        "H016"
+      ]
+    ],
+    "targets": 418
+  },
+  "extended": {
+    "codes": {
+      "AMBIGUOUS": 2,
+      "BOUNDARY": 9,
+      "MIXED": 4,
+      "OUT_OF_SCOPE": 25
+    },
+    "n": 40,
+    "sha256": "d1bc9c962b0baf39b3c507e7a814c16eb1d0ee48ea7fa17096ac584add465ba0"
+  },
+  "external": {
+    "blocks": 28,
+    "by_status": {
+      "CHECK_LINK": 7,
+      "KEEP_TOGETHER": 4,
+      "NO_LINK_FOUND": 23
+    },
+    "common_edges": [
+      [
+        "A02",
+        "A12"
+      ],
+      [
+        "A08",
+        "A34"
+      ],
+      [
+        "A13",
+        "A14"
+      ]
+    ],
+    "common_no_word_match": [
+      [
+        "A02",
+        "A12"
+      ],
+      [
+        "A08",
+        "A34"
+      ]
+    ],
+    "disputed_edges": [
+      [
+        "A02",
+        "A05"
+      ],
+      [
+        "A05",
+        "A12"
+      ],
+      [
+        "A16",
+        "A20"
+      ],
+      [
+        "A24",
+        "A25"
+      ]
+    ],
+    "matching_text_pairs": 14,
+    "reports": 34,
+    "scored": false,
+    "upstream_labels_read": false
+  },
+  "external_evaluation": false,
+  "gold_modified": false,
+  "human_signoff": false,
+  "scope": "POST_HOC_AI_ONLY",
+  "scoring": {
+    "conflicts": 287,
+    "dev_rows": 18,
+    "extrema": {
+      "all_21": {
+        "influential": 154,
+        "max_pp": 16.00729,
+        "min_pp": 13.43275
+      },
+      "either_source": {
+        "influential": 134,
+        "max_pp": 15.71551,
+        "min_pp": 13.45372
+      },
+      "prefix_denominator": 8518,
+      "window_denominator": 10967
+    },
+    "prefix": "bcbbacbd191eb4afadfa74164453aa74f320ce4cbae8b12a02303daf8ef3b93e",
+    "reference_rows": 1385,
+    "run_id": "4bf5628c94d340ebad23f5471cd761e6",
+    "scorer": "b7d164107b2f997772dcdf236a4a7d8182244b5842bfe1a234a062a7cee1a4a6",
+    "window": "b1535e38cc7ab1c82bc49d7d5eae0274d4e8eca956d2fe534aaf8bd58b88530a"
+  },
+  "training": false,
+  "vote_hashes": {
+    "A": "c5b564b4e9276bf63a9a166a44be57a5350e9b4347462ac74d96018ac0890131",
+    "B": "958a2a217932515dfbbaa5a96527e506585270ac7a603ad7e0d0e2afa04138c5",
+    "C": "bda755d466b2e6c3e5eed704b7452a9193ec610684a68db12354e2be33b66fe3",
+    "D": "4cdaca8615fa06174cf075070bea03508d1ad799c361e2e3f1412bf5e94cf23e",
+    "E": "028a021d82b69fe7ae5228ef76df39121cab6c717a7f0b80b64fe20ed5b90ec9",
+    "adjudication": "75a7787cd280670d211a13f4ac71db47d472bbe73f4622e33d5e2af58ad1a3b3",
+    "extA": "0004047414c017804397876b4b02a107a500a7fd39d865f48c015c1c4573251a",
+    "extB": "7d6d4d3d61b98f9ba789fecb5819b83452b7eb03c2eeaca04620f4d83bd38332",
+    "offset_review": "b798deae679c18355f8e19b3b944d37698fc99983547c471b456f6df50940df5"
+  }
+}

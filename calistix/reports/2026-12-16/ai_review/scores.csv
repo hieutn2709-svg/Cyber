@@ -1,0 +1,7 @@
+setting,changed_types,prefix_tp,prefix_fp,prefix_fn,prefix_F1,window_tp,window_fp,window_fn,window_F1,difference_displayed_pp
+original,0,1737,1422,3622,40.78,3042,2566,2317,55.48,14.7
+unanimous_only,154,1742,1417,3617,40.9,3077,2531,2282,56.11,15.21
+reviewed,168,1742,1417,3617,40.9,3076,2532,2283,56.1,15.2
+two_or_more,171,1742,1417,3617,40.9,3076,2532,2283,56.1,15.2
+train_type,287,1729,1430,3630,40.6,3020,2588,2339,55.07,14.47
+boundary_only,NA,1983,1176,3376,46.56,3513,2095,1846,64.06,17.5

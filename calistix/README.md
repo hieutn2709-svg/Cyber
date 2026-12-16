@@ -1,5 +1,9 @@
 # CaliSTIX research
 
+## 16 December 2026: evidence recovery and sensitivity analysis
+
+The 17 November backup contained G0 receipts, G1 detail and a shared 120-mention G2 sample. [Offline replay and reviewer packet](reports/2026-12-16/README.md) supersedes the earlier inventory of missing evidence. The verified sample missed all historical failures. All 19 changed dev rows contained training passages. Removing whole flagged rows also removes practically all long inputs. We screened 34 external report texts without opening their labels or computing scores. **G3 NO_GO; E0 not started.**
+
 ## 13 December 2026: completed pilot and context comparison
 
 The seed-1 RoBERTa pilot finished 3,526 updates on the T4. Its verified export was reused for paired inference on the same 1,385 dev rows. Micro-F1 rose from 40.78 to 55.48 with overlapping windows. The gain was concentrated on long inputs, many containing training text. This is exploratory; G3 remains NO_GO and official E0 has not run.

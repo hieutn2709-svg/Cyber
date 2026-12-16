@@ -1,6 +1,6 @@
 # Context coverage and cross-split overlap in CaliSTIX entity recognition
 
-**Working manuscript section, 13 December 2026.** This is a paired, exploratory development-set analysis of one completed pilot. It does not evaluate end-to-end STIX construction, confidence calibration, or document-level relations.
+**Working manuscript section, updated 16 December 2026.** This is a paired, exploratory development-set analysis of one completed pilot. It does not evaluate end-to-end STIX construction, confidence calibration, or document-level relations.
 
 ## Methods
 
@@ -29,6 +29,28 @@ The window variant still trailed spaCy seed 1 by 8.45 micro-F1 points. Relative 
 No raw row was identical across splits. This check missed containment of shorter rows in longer ones. In a post hoc, case-sensitive scan, the complete text of 767 training rows of at least 80 Unicode characters was present inside 30 longer development rows. The reverse direction identified eight development rows inside longer training rows. At 160 characters, 359 training rows still occurred in 22 development rows. Thresholds were diagnostic, not selection criteria; all references remained in the primary evaluation.
 
 We assigned a reference or prediction to the shared-text group only if its entire span lay within a single matched training substring of at least 80 characters in a longer development row. Among 2,203 such references, true positives rose from 213 to 1,145. Elsewhere, true positives rose from 1,524 to 1,897. Thus, 932 of the 1,305 net additional true positives (71.42%) lay in shared text. A separate screen for 20 consecutive, case-folded whitespace-delimited units yielded 825 of the net gained true positives in matching spans. Neither diagnostic identifies a causal effect of memorization or guarantees independence outside flagged regions. Raw rows may contain concatenated text from several reports. Sentence keys do not establish report provenance.
+
+## Sensitivity to overlap and annotation differences
+
+We rescored the two saved prediction sets without fitting the model or changing any annotations. Each exclusion rule was applied to both policies. We distinguish removal of complete rows from exclusion of individual mentions and predictions fully contained within one exact match. The latter retains the complete text seen by the model; this is a scoring restriction, not a new inference experiment. The overlap thresholds were chosen after the pilot. [All sensitivity tables](../reports/2026-12-16/sensitivity.csv) include the denominators and error counts.
+
+| Scoring population | Gold | Prefix micro-F1 | Window micro-F1 | Difference (pp) |
+|---|---:|---:|---:|---:|
+| Full development set | 5,359 | 40.78 | 55.48 | +14.70 |
+| Drop rows containing a full training row of at least 80 characters | 2,357 | 57.47 | 57.47 | 0.00 |
+| Drop rows at 160 characters | 2,483 | 57.09 | 57.87 | +0.78 |
+| Exclude only spans contained in matches at 80 characters | 3,156 | 51.30 | 57.56 | +6.26 |
+| Exclude only spans contained in matches at 160 characters | 4,129 | 45.93 | 55.97 | +10.04 |
+
+All 19 rows with changed predictions were among the 30 containing a training passage at the 80-character threshold. Removing these 30 rows retained only one of the 20 long rows. Its five mentions were already inside the first window. The zero difference therefore provides no estimate of the benefit on previously unseen long documents. Conversely, leaving out just one long row at a time yielded improvements ranging from 12.29 to 14.85 points: the result cannot be traced to one extreme row alone. This range measures influence, not sampling uncertainty.
+
+We also compared annotation consistency by translating training offsets to their location inside the matched development text and taking the union of projected typed spans. We counted each development mention once, prioritizing an exact typed match, then an exact boundary match with a different type, then any partial overlap. Of 2,203 enclosed development mentions, 1,717 had an identical annotation in the training text, 287 had the same boundaries but a different type, 34 had only partial overlap and 165 had no overlapping annotation. Of the 287 disagreements, 221 paired a training *tool* label with a development *malware* label, and 61 paired training *malware* with development *file*. These comparisons identify possible differences in annotation policy. They do not establish which label is correct.
+
+## Reproducibility and future evaluation
+
+Replaying the archived tokenizers reproduced 37,513 mention–configuration observations (5,359 mentions across seven configurations). At a length of 512, a single prefix covered 3,280, 3,232 and 3,266 references for RoBERTa, BERT and SecureBERT, respectively. Overlapping windows yielded exact boundaries for 5,359, 5,356 and 5,359 references. Neither coverage nor BIO reconstruction measures prediction quality. The same stratified 120 development mentions passed for all three tokenizers, but none of the historical failures occurred in this sample. Full-corpus checks are therefore necessary.
+
+We identified 34 candidate reports in the plain-text test directory of [AnnoCTR (Lange et al., 2024)](https://aclanthology.org/2024.lrec-main.103/). The [pinned inventory](../reports/2026-12-16/external_inputs.json) covers this directory alone. Each report exceeded 510 content tokens. We found no exact 80-character substring or ten consecutive normalized alphanumeric tokens in common with an individual CaliSTIX training or development row. Fourteen within-corpus pairs shared ten-token sequences. These reports remain candidates pending provenance review, annotation harmonization and a fixed evaluation protocol. We did not open the test labels or score this collection.
 
 ## Implications
 

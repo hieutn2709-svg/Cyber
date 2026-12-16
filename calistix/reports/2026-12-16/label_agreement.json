@@ -1,0 +1,286 @@
+{
+  "annotation": {
+    "160": {
+      "all_sources": {
+        "dev_crosses_matched_boundary": 0,
+        "dev_to_train": {
+          "denominator": 1230,
+          "exact_boundary_type_disagreements": {
+            "attack-pattern -> threat-actor": 1,
+            "file -> malware": 31,
+            "malware -> tool": 120,
+            "threat-actor -> malware": 1
+          },
+          "types": {
+            "no_overlap": 106,
+            "partial_overlap": 15,
+            "same_span_other_type": 153,
+            "same_span_type": 956
+          }
+        },
+        "occurrences": 360,
+        "rows": 22,
+        "train_to_dev": {
+          "denominator": 1167,
+          "exact_boundary_type_disagreements": {
+            "malware -> file": 32,
+            "malware -> threat-actor": 1,
+            "threat-actor -> attack-pattern": 1,
+            "tool -> malware": 120
+          },
+          "types": {
+            "no_overlap": 42,
+            "partial_overlap": 15,
+            "same_span_other_type": 154,
+            "same_span_type": 956
+          }
+        }
+      },
+      "by_training_source": {
+        "APTNER": {
+          "dev_crosses_matched_boundary": 1,
+          "dev_to_train": {
+            "denominator": 176,
+            "exact_boundary_type_disagreements": {
+              "file -> malware": 1,
+              "threat-actor -> malware": 1
+            },
+            "types": {
+              "no_overlap": 6,
+              "partial_overlap": 2,
+              "same_span_other_type": 2,
+              "same_span_type": 166
+            }
+          },
+          "occurrences": 51,
+          "rows": 14,
+          "train_to_dev": {
+            "denominator": 174,
+            "exact_boundary_type_disagreements": {
+              "malware -> file": 1,
+              "malware -> threat-actor": 1
+            },
+            "types": {
+              "no_overlap": 4,
+              "partial_overlap": 2,
+              "same_span_other_type": 2,
+              "same_span_type": 166
+            }
+          }
+        },
+        "DNRTI": {
+          "dev_crosses_matched_boundary": 0,
+          "dev_to_train": {
+            "denominator": 1060,
+            "exact_boundary_type_disagreements": {
+              "attack-pattern -> threat-actor": 1,
+              "file -> malware": 31,
+              "malware -> tool": 120
+            },
+            "types": {
+              "no_overlap": 101,
+              "partial_overlap": 14,
+              "same_span_other_type": 152,
+              "same_span_type": 793
+            }
+          },
+          "occurrences": 309,
+          "rows": 20,
+          "train_to_dev": {
+            "denominator": 996,
+            "exact_boundary_type_disagreements": {
+              "malware -> file": 31,
+              "threat-actor -> attack-pattern": 1,
+              "tool -> malware": 120
+            },
+            "types": {
+              "no_overlap": 38,
+              "partial_overlap": 13,
+              "same_span_other_type": 152,
+              "same_span_type": 793
+            }
+          }
+        }
+      }
+    },
+    "80": {
+      "all_sources": {
+        "dev_crosses_matched_boundary": 0,
+        "dev_to_train": {
+          "denominator": 2203,
+          "exact_boundary_type_disagreements": {
+            "attack-pattern -> threat-actor": 1,
+            "attack-pattern -> vulnerability": 1,
+            "file -> malware": 61,
+            "malware -> tool": 221,
+            "threat-actor -> malware": 2,
+            "tool -> malware": 1
+          },
+          "types": {
+            "no_overlap": 165,
+            "partial_overlap": 34,
+            "same_span_other_type": 287,
+            "same_span_type": 1717
+          }
+        },
+        "occurrences": 771,
+        "rows": 30,
+        "train_to_dev": {
+          "denominator": 2139,
+          "exact_boundary_type_disagreements": {
+            "identity -> attack-pattern": 1,
+            "malware -> file": 62,
+            "malware -> threat-actor": 2,
+            "malware -> tool": 1,
+            "threat-actor -> attack-pattern": 1,
+            "tool -> malware": 221,
+            "vulnerability -> attack-pattern": 1
+          },
+          "types": {
+            "no_overlap": 104,
+            "partial_overlap": 29,
+            "same_span_other_type": 289,
+            "same_span_type": 1717
+          }
+        }
+      },
+      "by_training_source": {
+        "APTNER": {
+          "dev_crosses_matched_boundary": 2,
+          "dev_to_train": {
+            "denominator": 383,
+            "exact_boundary_type_disagreements": {
+              "attack-pattern -> identity": 1,
+              "file -> malware": 1,
+              "malware -> tool": 2,
+              "threat-actor -> malware": 2
+            },
+            "types": {
+              "no_overlap": 9,
+              "partial_overlap": 3,
+              "same_span_other_type": 6,
+              "same_span_type": 365
+            }
+          },
+          "occurrences": 135,
+          "rows": 18,
+          "train_to_dev": {
+            "denominator": 383,
+            "exact_boundary_type_disagreements": {
+              "identity -> attack-pattern": 1,
+              "malware -> file": 1,
+              "malware -> threat-actor": 2,
+              "tool -> malware": 2
+            },
+            "types": {
+              "no_overlap": 9,
+              "partial_overlap": 3,
+              "same_span_other_type": 6,
+              "same_span_type": 365
+            }
+          }
+        },
+        "DNRTI": {
+          "dev_crosses_matched_boundary": 0,
+          "dev_to_train": {
+            "denominator": 1831,
+            "exact_boundary_type_disagreements": {
+              "attack-pattern -> threat-actor": 1,
+              "attack-pattern -> vulnerability": 1,
+              "file -> malware": 61,
+              "malware -> tool": 219,
+              "tool -> malware": 1
+            },
+            "types": {
+              "no_overlap": 157,
+              "partial_overlap": 32,
+              "same_span_other_type": 283,
+              "same_span_type": 1359
+            }
+          },
+          "occurrences": 636,
+          "rows": 26,
+          "train_to_dev": {
+            "denominator": 1763,
+            "exact_boundary_type_disagreements": {
+              "malware -> file": 61,
+              "malware -> tool": 1,
+              "threat-actor -> attack-pattern": 1,
+              "tool -> malware": 219,
+              "vulnerability -> attack-pattern": 1
+            },
+            "types": {
+              "no_overlap": 96,
+              "partial_overlap": 25,
+              "same_span_other_type": 283,
+              "same_span_type": 1359
+            }
+          }
+        }
+      }
+    }
+  },
+  "prefix_sha256": "bcbbacbd191eb4afadfa74164453aa74f320ce4cbae8b12a02303daf8ef3b93e",
+  "projection_diagnostic": {
+    "160": {
+      "false_positives": {
+        "prefix_fp": 90,
+        "prefix_matching_train": 2,
+        "window_fp": 563,
+        "window_matching_train": 30
+      },
+      "no_overlap": {
+        "gold": 106,
+        "prefix_tp": 10,
+        "window_tp": 42
+      },
+      "partial_overlap": {
+        "gold": 15,
+        "prefix_tp": 1,
+        "window_tp": 4
+      },
+      "same_span_other_type": {
+        "gold": 153,
+        "prefix_tp": 6,
+        "window_tp": 39
+      },
+      "same_span_type": {
+        "gold": 956,
+        "prefix_tp": 92,
+        "window_tp": 574
+      }
+    },
+    "80": {
+      "false_positives": {
+        "prefix_fp": 161,
+        "prefix_matching_train": 5,
+        "window_fp": 1028,
+        "window_matching_train": 69
+      },
+      "no_overlap": {
+        "gold": 165,
+        "prefix_tp": 17,
+        "window_tp": 80
+      },
+      "partial_overlap": {
+        "gold": 34,
+        "prefix_tp": 2,
+        "window_tp": 13
+      },
+      "same_span_other_type": {
+        "gold": 287,
+        "prefix_tp": 11,
+        "window_tp": 78
+      },
+      "same_span_type": {
+        "gold": 1717,
+        "prefix_tp": 183,
+        "window_tp": 974
+      }
+    }
+  },
+  "records": 1385,
+  "run_id": "4bf5628c94d340ebad23f5471cd761e6",
+  "scope": "POST_HOC_DEV_ONLY",
+  "window_sha256": "b1535e38cc7ab1c82bc49d7d5eae0274d4e8eca956d2fe534aaf8bd58b88530a"
+}

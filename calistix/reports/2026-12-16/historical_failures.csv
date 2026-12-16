@@ -1,0 +1,17 @@
+encoder,split,sentence_key,start,end,label,before,candidate,shadow
+roberta,train,APTNER:983,19,39,tool,OWNER_BIO_ROUNDTRIP_MISMATCH,True,NA
+roberta,train,APTNER:7295,95,129,file,OWNER_BIO_ROUNDTRIP_MISMATCH,True,NA
+bert,train,APTNER:5602,1727,1742,identity,NO_FULL_WINDOW,False,True
+bert,train,APTNER:5602,1851,1863,identity,NO_FULL_WINDOW,False,True
+bert,train,APTNER:5602,1972,1980,identity,NO_FULL_WINDOW,False,True
+bert,train,DNRTI:3344,0,12,threat-actor,NO_FULL_WINDOW,False,True
+bert,train,DNRTI:3346,0,4,identity,NO_FULL_WINDOW,False,True
+bert,train,DNRTI:3347,0,4,identity,NO_FULL_WINDOW,False,True
+bert,train,DNRTI:3574,0,15,identity,NO_FULL_WINDOW,False,True
+bert,train,DNRTI:3575,0,12,identity,NO_FULL_WINDOW,False,True
+bert,train,DNRTI:3576,0,8,identity,NO_FULL_WINDOW,False,True
+bert,train,DNRTI:5919,0,5,identity,NO_FULL_WINDOW,False,True
+bert,dev,APTNER:5594,2282,2294,threat-actor,NO_FULL_WINDOW,False,True
+bert,dev,APTNER:5594,2654,2658,identity,NO_FULL_WINDOW,False,True
+bert,dev,APTNER:5594,2843,2847,identity,NO_FULL_WINDOW,False,True
+securebert,train,APTNER:983,19,39,tool,OWNER_BIO_ROUNDTRIP_MISMATCH,True,NA

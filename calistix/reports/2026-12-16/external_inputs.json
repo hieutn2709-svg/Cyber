@@ -1,0 +1,179 @@
+{
+  "repository": "boschresearch/anno-ctr-lrec-coling-2024",
+  "commit": "d510b6949e1938d47c93a43eedd562dc538439dc",
+  "path": "AnnoCTR/text/test",
+  "license": "CC-BY-SA-4.0",
+  "citation": "Lange et al. (2024), AnnoCTR, https://aclanthology.org/2024.lrec-main.103/",
+  "sources": [
+    {
+      "path": "AnnoCTR/text/test/intel471_2021-07-14_how-cybercriminals-create-turbulence-for.txt",
+      "sha": "23958d27b2822de17989bc47cc34ea182270c06c",
+      "size": 6334
+    },
+    {
+      "path": "AnnoCTR/text/test/intel471_2021-07-28_ransomware-as-a-service-fivehands.txt",
+      "sha": "eb135d173750cd723fbc71a2b56f225e905a9b81",
+      "size": 7621
+    },
+    {
+      "path": "AnnoCTR/text/test/intel471_2021-08-18_information-stealer-ransomware-account-takeover.txt",
+      "sha": "b3c5c02dedc152b0220001f25f3093af5b185fc0",
+      "size": 6565
+    },
+    {
+      "path": "AnnoCTR/text/test/intel471_2021-08-23_shinyhunters-data-breach-mitre-attack.txt",
+      "sha": "eac0e0b632d29a4cf08289e29dbcd691a925a226",
+      "size": 6545
+    },
+    {
+      "path": "AnnoCTR/text/test/intel471_2021-09-09_groove-gang-ransomware-babuk-revil.txt",
+      "sha": "d73ab04a0f7f466912edcc53d346cdf759f4492e",
+      "size": 24005
+    },
+    {
+      "path": "AnnoCTR/text/test/intel471_2021-09-30_public-sector-cybersecurity-threats-2021.txt",
+      "sha": "a164a817310960a70ea9d1e704f33098c8ac552d",
+      "size": 5562
+    },
+    {
+      "path": "AnnoCTR/text/test/intel471_2021-11-02_shipping-companies-ransomware-credentials.txt",
+      "sha": "2ebc4ccbb2ed79ee4131a7d5177417257ad151ac",
+      "size": 5962
+    },
+    {
+      "path": "AnnoCTR/text/test/intel471_2021-12-09_emotet-returns-december-2021.txt",
+      "sha": "503c4d6c8c00ad348d2a664dc6e9b88b78506a03",
+      "size": 13332
+    },
+    {
+      "path": "AnnoCTR/text/test/lab52_2020-08-26_a-twisted-malware-infection-chain.txt",
+      "sha": "07197ea4c062c539d58f4512df31936b0d3ba4c5",
+      "size": 7874
+    },
+    {
+      "path": "AnnoCTR/text/test/lab52_2021-04-29_chimera-apt-updates-on-its.txt",
+      "sha": "18cd0730da2c57b3976bdd5e7ad1449ebf634b95",
+      "size": 7245
+    },
+    {
+      "path": "AnnoCTR/text/test/lab52_2021-05-17_literature-lover-targeting-colombia-with.txt",
+      "sha": "2d3aae05c69d82602c23d688a688ed798c91a18c",
+      "size": 7332
+    },
+    {
+      "path": "AnnoCTR/text/test/lab52_2021-07-05_quick-review-of-babuk-ransomware.txt",
+      "sha": "bc10740a3b1989ccdd0b3e7818e4354707b73ed4",
+      "size": 5867
+    },
+    {
+      "path": "AnnoCTR/text/test/lab52_2022-01-10_tokyox-dll-side-loading-an.txt",
+      "sha": "22914b21457c29067b7d7b5ee49a9755f9ae8d63",
+      "size": 10634
+    },
+    {
+      "path": "AnnoCTR/text/test/lab52_2022-01-12_tokyox-dll-side-loading-an.txt",
+      "sha": "bdbe4c6b2fef591e268e1dce84b53d42e196d109",
+      "size": 7734
+    },
+    {
+      "path": "AnnoCTR/text/test/lab52_2022-01-24_new-transparentribe-operation-targeting-india.txt",
+      "sha": "e79b7120939f64f260ebb4d8845a211306421f29",
+      "size": 8922
+    },
+    {
+      "path": "AnnoCTR/text/test/proofpoint_2021-10-28_ta575-uses-squid-game-lures.txt",
+      "sha": "34e3d195d6e592e712018aebc104b343ab474a21",
+      "size": 3877
+    },
+    {
+      "path": "AnnoCTR/text/test/proofpoint_2021-11-18_triple-threat-north-korea-aligned.txt",
+      "sha": "43f33812f97b11e1ef784d0bec764abe912e1374",
+      "size": 3418
+    },
+    {
+      "path": "AnnoCTR/text/test/proofpoint_2021-11-30_high-volume-german-phishing-campaign.txt",
+      "sha": "0d2f6b7b80f85ff11e2ad37ea7404432f021aa4f",
+      "size": 5653
+    },
+    {
+      "path": "AnnoCTR/text/test/proofpoint_2021-12-07_university-targeted-credential-phishing-campaigns.txt",
+      "sha": "841157d99d1ed081076dfe6bf6fa0d2fbe46a08e",
+      "size": 6420
+    },
+    {
+      "path": "AnnoCTR/text/test/proofpoint_2021-12-09_holiday-feelin-ta575-brings-warm.txt",
+      "sha": "df56d64262133ca665eadf437d871cfacedfbac6",
+      "size": 5052
+    },
+    {
+      "path": "AnnoCTR/text/test/proofpoint_2021-12-13_tinynuke-banking-malware-targets-french.txt",
+      "sha": "4123ed1da9fb06d9268ab017dc370fa968801c35",
+      "size": 9611
+    },
+    {
+      "path": "AnnoCTR/text/test/proofpoint_2022-01-27_oivavoii-active-malicious-hybrid-cloud.txt",
+      "sha": "80275ba15eadf0447ca7974eed76b3d6b755b2c3",
+      "size": 6226
+    },
+    {
+      "path": "AnnoCTR/text/test/proofpoint_2022-02-03_mfa-psa-oh-my.txt",
+      "sha": "50d7512b1c16133bd29e449e53b22fe7db7d0e4a",
+      "size": 9804
+    },
+    {
+      "path": "AnnoCTR/text/test/quoteintelligence_2021-02-16_dns-over-https-doh.txt",
+      "sha": "f277efdfbf93fd0cfdd025c57cc3da6515abe578",
+      "size": 9021
+    },
+    {
+      "path": "AnnoCTR/text/test/quoteintelligence_2021-04-28_us-sanctions-against-russias-cyber.txt",
+      "sha": "ac23b9c8322c8e06cfeabefc88ca466be4cd0660",
+      "size": 9946
+    },
+    {
+      "path": "AnnoCTR/text/test/quoteintelligence_2021-05-20_how-the-demise-of-third.txt",
+      "sha": "82f3de3e0dec86917e7501b60f87d08f30650878",
+      "size": 9296
+    },
+    {
+      "path": "AnnoCTR/text/test/quoteintelligence_2021-06-30_daily-operations-of-a-nigerian.txt",
+      "sha": "daacdd7b782822f293849380ebb62ed7794aa727",
+      "size": 19332
+    },
+    {
+      "path": "AnnoCTR/text/test/zscaler_2021-09-09_cloudfall-targets-researchers-and-scientists.txt",
+      "sha": "5f8fd696024db98f5ce967459547f343db297657",
+      "size": 20947
+    },
+    {
+      "path": "AnnoCTR/text/test/zscaler_2021-09-28_squirrelwaffle-new-loader-delivering-cobalt.txt",
+      "sha": "ffde0dbd391c13e596ab76d43aaac8bff5c3c249",
+      "size": 19647
+    },
+    {
+      "path": "AnnoCTR/text/test/zscaler_2021-10-08_new-trickbot-and-bazarloader-campaigns.txt",
+      "sha": "aace4c2ec81a65dbd6629412f402582ce6b75cc0",
+      "size": 11656
+    },
+    {
+      "path": "AnnoCTR/text/test/zscaler_2021-10-15_atomsilo-ransomware-enters-league-double.txt",
+      "sha": "c954d8ed24addb9b4bb5e5e90dca591af1b96b92",
+      "size": 5707
+    },
+    {
+      "path": "AnnoCTR/text/test/zscaler_2021-10-22_new-multiloginbot-phishing-campaign.txt",
+      "sha": "cc652b61052e4ac1a3c2ca91eac15d424e80c84c",
+      "size": 12021
+    },
+    {
+      "path": "AnnoCTR/text/test/zscaler_2021-11-05_spike-danabot-malware-activity.txt",
+      "sha": "d259262ec0ece3531b81e19e2e5f6e1d190d82b9",
+      "size": 10025
+    },
+    {
+      "path": "AnnoCTR/text/test/zscaler_2021-11-16_return-emotet-malware.txt",
+      "sha": "4f3c9771f11959486aad4bd9e42d26259f67f86b",
+      "size": 5752
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+encoder,policy,split,rows,windows,multi_window_rows,mentions,collisions,bio_mismatches,supervised_tokens,missing,extra_including_duplicates,repeated_outputs,exact_rows,wrong_owner,without_exact_window,multiple_exact_windows,other_hits,unmasked_other_hits
+roberta,raw,train,14103,14112,5,28912,0,0,435428,0,0,0,14103,0,0,65,613,0
+roberta,raw,dev,1385,1454,15,5359,0,0,81032,0,0,0,1385,0,0,815,2031,0
+bert,outer_control_projection,train,14103,14114,6,28912,0,0,477452,0,0,0,14103,0,0,83,765,0
+bert,outer_control_projection,dev,1385,1460,15,5359,0,0,88112,0,0,0,1385,0,0,789,2276,0
+securebert,trim_mask_space,train,14103,14112,5,28912,0,0,438625,0,0,0,14103,0,0,70,579,0
+securebert,trim_mask_space,dev,1385,1454,15,5359,0,0,81819,0,0,0,1385,0,0,779,2043,0

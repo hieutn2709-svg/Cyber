@@ -1,0 +1,8 @@
+encoder,max_length,stratum,gold_mentions,prefix_full,sliding_full,sliding_full_exact
+bert,256,all,5359,2868,5359,5359
+bert,512,all,5359,3233,5359,5359
+roberta,256,all,5359,2897,5359,5359
+roberta,512,all,5359,3280,5359,5359
+securebert,256,all,5359,2892,5359,5359
+securebert,512,all,5359,3266,5359,5359
+securebert,1024,all,5359,3824,5359,5359

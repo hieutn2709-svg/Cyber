@@ -1,0 +1,76 @@
+{
+  "as_of_local": "2026-12-17",
+  "external": {
+    "block_manifest": "e56fde9d93ec4866aabde4c7aa883e8421840357b8027015345e5137648e9d43",
+    "content_tokens": 88063,
+    "holdout_certified": false,
+    "labels_accessed": false,
+    "provisional_blocks": 28,
+    "reports": 34,
+    "reports_pending_source_check": 7,
+    "scored": false,
+    "text_manifest": "0b2971bfa8f515d6cdf4b90b71e2b1179d7d3e1f5a5154817ab72a773f8f6b1a",
+    "unresolved_blocks": [
+      "A02",
+      "A16",
+      "A24"
+    ],
+    "upstream_commit": "d510b6949e1938d47c93a43eedd562dc538439dc",
+    "windows_512": 236
+  },
+  "files": {
+    "private/dev_effects.csv": "c42cd07585fd8384215b1f8708a1c621ad96c9178ac6d91aaa09d48243d971ef",
+    "private/dev_scoring_reference.jsonl": "0819dd2fd91b01673cf56d295e23429f0451225ab6b9abcaf6b4a05dd70b3f03",
+    "private/external_disputes.csv": "8161bec74d89b03bfd9ff9968b57a832a633a15412807f0116639f463cd357f0",
+    "private/preserved_40.csv": "58e54a47894e77a15018af34b55f6f84202a2f7e803383d0d727f63f02857603",
+    "private/reference_418.csv": "9e34653f62c62e8d78061d3aba654eb4f956a3da9bb3a3c69a4df5a95f93198e",
+    "summary/e0_plan_only.csv": "f36f9918b917cf83b01555d77bb80d43e71f2171ca2c2dbe75bacb147d46948b",
+    "summary/external_blocks.csv": "e56fde9d93ec4866aabde4c7aa883e8421840357b8027015345e5137648e9d43",
+    "summary/external_register.csv": "0b2971bfa8f515d6cdf4b90b71e2b1179d7d3e1f5a5154817ab72a773f8f6b1a",
+    "summary/paired_scores.csv": "8a78ec8dbf5693280b0d22aeb481bfd779b5f40be2fa6a851eebac5761936595",
+    "summary/per_label.csv": "4862cab82db28b70878a1c6666e0524fa61992ad72c1f618d5f23a80a1e3c6c4",
+    "summary/readiness.json": "7f0c82329e6b815af22151ad62245769299c2d5a8b715390a8472ca1eef05b61"
+  },
+  "gold_edited": false,
+  "human_labels_certified": false,
+  "input_zip_sha256": {
+    "replay": "ac12e510bf8e0460edfa78f58596617051cfdf33e044fc09f20323d47c8a1ac0",
+    "review": "6288763a7e19dccb9e8df501faa6c15d5ba7712491c19315fb58dde6d11b2620"
+  },
+  "purpose": "AI_REFERENCE_ONLY",
+  "review": {
+    "changed_positions": {
+      "dev": 199,
+      "train": 1
+    },
+    "counts": {
+      "CONTESTED": 6,
+      "INSUFFICIENT": 34,
+      "SUPPORTED": 27,
+      "UNANIMOUS": 356
+    },
+    "form_records": 423,
+    "preserved": 40,
+    "proposal_records": 383,
+    "unique_positions": 418,
+    "unique_proposals": 378,
+    "unique_proposals_already_same": 178
+  },
+  "scoring": {
+    "dev_mentions": 5359,
+    "effect_on_changed_positions": {
+      "prefix_gain": 9,
+      "prefix_loss": 5,
+      "prefix_unchanged": 185,
+      "window_gain": 56,
+      "window_loss": 21,
+      "window_unchanged": 122
+    },
+    "evaluable_dev_rows": 1385,
+    "predictions_refit": false,
+    "prefix_sha256": "bcbbacbd191eb4afadfa74164453aa74f320ce4cbae8b12a02303daf8ef3b93e",
+    "run_id": "4bf5628c94d340ebad23f5471cd761e6",
+    "window_sha256": "b1535e38cc7ab1c82bc49d7d5eae0274d4e8eca956d2fe534aaf8bd58b88530a"
+  },
+  "training_performed": false
+}

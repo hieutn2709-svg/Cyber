@@ -1,5 +1,9 @@
 # CaliSTIX research
 
+## 17 December 2026: reference snapshot and G2 checks
+
+[Reference and review packet](reports/2026-12-17/README.md) · [Paired dev scores](reports/2026-12-17/summary/paired_scores.csv) · [Window audit](reports/2026-12-17/window_check/g2_counts.csv). Merged all three review forms by position and kept all 40 unresolved source labels. The broader AI reference changes 199 dev types. The primary result still uses original labels. The 34 external texts are grouped for provenance review only. A 9-run plan exists; G3 is not cleared, and no E0 job was launched.
+
 ## 16 December 2026: masked AI review and exact sensitivity bounds
 
 [Read the audit](reports/2026-12-16/ai_review/README.md) · [Working paper](paper/context_coverage_results.md). Three AI readers made 1,269 first-pass decisions across 423 form entries. The reviewed alternative changes 168 of 5,359 dev types, without editing the corpus or refitting the model. Over all joint assignments of 21 types to the 287 disputed spans, the window-minus-prefix difference stays between +13.43 and +16.01 micro-F1 points for these fixed predictions. This bound does not address text leakage, annotation omissions or external validity. The original evaluation stands. No human signature, G3 clearance, E0 training or new holdout score is implied.

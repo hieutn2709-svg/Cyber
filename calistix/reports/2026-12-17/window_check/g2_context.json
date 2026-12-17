@@ -1,0 +1,15 @@
+{
+  "kind": "GOLD_BIO_MULTIPLICITY_AUDIT",
+  "source": "3be0ea64f7f71cb972b34b82df7b033fbf5ad7ac7ae4a4fa8ed12dc0f7cffa33",
+  "inputs": {
+    "data/train.jsonl": "ba267cd227359e6803eee523d65de2f97de33b92d1a9067afc4503eb9587c863",
+    "data/dev.jsonl": "7869c17378f23cc0ebf5ebc2932f414999ec6db8d8f3074a729e15bf9ee29462",
+    "configs/labels.json": "caf5de7c75d27f05af1d3a36cd45b5e20fd4cf09fcc6c87d43ec6abefda1f459"
+  },
+  "length": 512,
+  "overlap": 128,
+  "models_loaded": false,
+  "prediction_scores": false,
+  "training_authorized": false,
+  "release_accepted": false
+}

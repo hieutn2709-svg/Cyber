@@ -1,0 +1,10 @@
+experiment_id,model_id,revision,seed,status,decoder,max_length,max_length_includes_special_tokens,stride_overlap,batch_size,gradient_accumulation,learning_rate,weight_decay,epochs_max,early_stopping_patience,precision,checkpoint_selection
+E0_roberta_S1,FacebookAI/roberta-base,e2da8e2f811d1448a5b465c236feacd80ffbac7b,1,BLOCKED_NO_G3,Softmax,512,True,128,8,1,2e-05,0.01,8,3,fp32,canonical evaluator dev micro entity exact-match F1
+E0_roberta_S42,FacebookAI/roberta-base,e2da8e2f811d1448a5b465c236feacd80ffbac7b,42,BLOCKED_NO_G3,Softmax,512,True,128,8,1,2e-05,0.01,8,3,fp32,canonical evaluator dev micro entity exact-match F1
+E0_roberta_S2026,FacebookAI/roberta-base,e2da8e2f811d1448a5b465c236feacd80ffbac7b,2026,BLOCKED_NO_G3,Softmax,512,True,128,8,1,2e-05,0.01,8,3,fp32,canonical evaluator dev micro entity exact-match F1
+E0_bert_S1,google-bert/bert-base-cased,5532cc56f74641d4bb33641f5c76a55d11f846e0,1,BLOCKED_NO_G3,Softmax,512,True,128,8,1,2e-05,0.01,8,3,fp32,canonical evaluator dev micro entity exact-match F1
+E0_bert_S42,google-bert/bert-base-cased,5532cc56f74641d4bb33641f5c76a55d11f846e0,42,BLOCKED_NO_G3,Softmax,512,True,128,8,1,2e-05,0.01,8,3,fp32,canonical evaluator dev micro entity exact-match F1
+E0_bert_S2026,google-bert/bert-base-cased,5532cc56f74641d4bb33641f5c76a55d11f846e0,2026,BLOCKED_NO_G3,Softmax,512,True,128,8,1,2e-05,0.01,8,3,fp32,canonical evaluator dev micro entity exact-match F1
+E0_securebert_S1,cisco-ai/SecureBERT2.0-base,dfd18e09f1a0e7b660b2a3fcf4030252c3e08dfa,1,BLOCKED_NO_G3,Softmax,512,True,128,8,1,2e-05,0.01,8,3,fp32,canonical evaluator dev micro entity exact-match F1
+E0_securebert_S42,cisco-ai/SecureBERT2.0-base,dfd18e09f1a0e7b660b2a3fcf4030252c3e08dfa,42,BLOCKED_NO_G3,Softmax,512,True,128,8,1,2e-05,0.01,8,3,fp32,canonical evaluator dev micro entity exact-match F1
+E0_securebert_S2026,cisco-ai/SecureBERT2.0-base,dfd18e09f1a0e7b660b2a3fcf4030252c3e08dfa,2026,BLOCKED_NO_G3,Softmax,512,True,128,8,1,2e-05,0.01,8,3,fp32,canonical evaluator dev micro entity exact-match F1

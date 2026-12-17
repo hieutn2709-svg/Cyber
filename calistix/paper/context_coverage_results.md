@@ -1,6 +1,6 @@
 # Context coverage and cross-split overlap in CaliSTIX entity recognition
 
-**Working manuscript section, updated 16 December 2026.** This is a paired, exploratory development-set analysis of one completed pilot. It does not evaluate end-to-end STIX construction, confidence calibration, or document-level relations.
+**Working manuscript section, updated 17 December 2026.** This is a paired, exploratory development-set analysis of one completed pilot. It does not evaluate end-to-end STIX construction, confidence calibration, or document-level relations.
 
 ## Methods
 
@@ -65,6 +65,14 @@ We also computed an exact bound that requires no trust in the AI labels. The num
 
 Restricting each choice to the two source labels gave a range of **+13.45 to +15.72 points**. Allowing any of the 21 types gave **+13.43 to +16.01 points**; only 154 of the 287 positions could affect the difference. We reconstructed the four endpoint assignments and checked them with the original scorer. These are deterministic limits on a specific source of error, not confidence intervals. They do not cover missing entities, boundary changes, retraining, or cross-split leakage. The improvement on this split cannot be explained solely by the 287 type disputes.
 
+## Extending the sensitivity check beyond disputed mentions
+
+We then asked whether the result depended on restricting the audit to the 287 type conflicts. For this separate analysis we combined the conflict panel, a stratified sample of 120 development mentions and 16 historical alignment failures. These panels contain 423 entries but only 418 distinct positions after matching split, row and offsets. All five repeated positions received consistent decisions. Of 378 distinct AI proposals, 178 repeated the source type, 199 differed on development data, and one differed on a training example. We preserved the original type at 40 unresolved positions. We recorded the training discrepancy for review only.
+
+Relative to the conflict-only analysis, the broader reference changed 31 additional development types. Across the 199 positions, 56 previously incorrect window predictions became correct and 21 previously correct predictions became incorrect. The corresponding prefix counts were nine and five. These shifts yielded [micro-F1 scores](../reports/2026-12-17/summary/paired_scores.csv) of 40.88 for the prefix and 56.11 for sliding windows, a difference of 15.23 points. The extra 31 changes accounted for just one net window match and one net prefix loss. The broader reference therefore carried little additional weight in the paired comparison, despite changes in individual label counts.
+
+The small aggregate shift concealed a larger change for *malware*. Under sliding windows, [type-specific F1](../reports/2026-12-17/summary/per_label.csv) rose from 48.97 to 52.95 as reference support fell from 736 to 657 and true positives rose from 380 to 390. This contrast reflects both reclassification and a changed denominator. The conditional bounds above apply only to the original 287 positions. Neither reference variant supplied new training supervision or independent evidence of accuracy.
+
 ## Reproducibility and future evaluation
 
 Replaying the archived tokenizers reproduced 37,513 mention–configuration observations (5,359 mentions across seven configurations). At a length of 512, a single prefix covered 3,280, 3,232 and 3,266 references for RoBERTa, BERT and SecureBERT, respectively. Overlapping windows yielded exact boundaries for 5,359, 5,356 and 5,359 references. Neither coverage nor BIO reconstruction measures prediction quality. The same stratified 120 development mentions passed for all three tokenizers, but none of the historical failures occurred in this sample. Full-corpus checks are therefore necessary.
@@ -74,6 +82,8 @@ We identified 34 candidate reports in the plain-text test directory of [AnnoCTR 
 All three BERT development boundary failures occurred in passages containing the corresponding training rows. On 64 [constructed controls](../reports/2026-12-16/ai_review/controls/controls.json), the proposed offset extension exactly recovered all 64 targets when an invisible character was defined to belong to the span. On the identical strings with visible-only boundaries it recovered none; native offsets showed the reverse. These paired fixtures test annotation conventions, not their prevalence. None of the 34 candidate reports contained either target character, so that collection cannot resolve the convention.
 
 Two AI reviews proposed three common report links. Two of these pairs shared no normalized ten-token sequence. We provisionally grouped the 34 reports into 28 blocks by taking the union of both readers' links, with seven reports in disputed blocks. The result illustrates why a string-overlap screen alone cannot establish event independence. No external predictions or labels were used.
+
+For a separate check at length 512 and overlap 128, we decoded the assigned reference BIO tags for each window and compared the resulting multiset of spans across windows with the original 34,271 annotations. This [multiplicity audit](../reports/2026-12-17/window_check/g2_counts.csv) found no additional or duplicate spans for any candidate. Native BERT offsets failed to represent ten training and three development mentions. Projecting the affected boundaries restored the 13 mentions and changed 44 token positions from ignored to supervised. For SecureBERT, masking 39 whitespace positions removed 38 outside tags and one entity-continuation tag without changing the reconstructed spans. Identical decoded annotations can therefore conceal different supervision during fitting. These checks do not test predicted logits.
 
 ## Implications
 

@@ -1,0 +1,36 @@
+{
+  "agent": "AI-P",
+  "type": "AI_REVIEW_ONLY",
+  "protocol": {
+    "vote": "CONDITIONAL",
+    "findings": [
+      "Ủng hộ dùng P2-R1 để so sánh nội bộ trên dev nếu nhóm chấp nhận bản dựng lại và các lựa chọn mới. Cả 9 cấu hình, mỗi cấu hình 16 trường, khớp v1.1 và e0_plan_only.csv sau khi bỏ status. Ba encoder × seed 1/42/2026; Softmax FP32, 512 gồm 2 token đặc biệt, chồng 128, bước 382.",
+      "Gold và bộ chấm khớp SHA-256. Train: 14.103 câu, 28.912 thực thể; dev: 1.385 câu, 5.359 thực thể. Không phát hiện khóa trùng, biên sai, thực thể lặp hoặc chồng nhau trong từng câu. Bộ chấm so khớp tập (source:sent_id, đầu, cuối, nhãn) theo chỉ số Unicode, không tính điểm cuối. Macro lấy trung bình F1 từng nhãn có Gold sau khi làm tròn từng F1 đến hai chữ số.",
+      "Không trùng toàn bộ dòng giữa hai tập nhưng 767 dòng train từ 80 ký tự xuất hiện nguyên văn trong 30 dòng dev. Có 2.203/5.359 thực thể dev nằm trọn trong các đoạn này. Không có ID tài liệu gốc; không suy rộng điểm dev thành kết quả kiểm thử độc lập.",
+      "CPU cho thấy RoBERTa dùng biên gốc, BERT mở rộng biên quanh U+0008/U+200D, SecureBERT cắt khoảng trắng ở biên và bỏ giám sát token chỉ có khoảng trắng đều tái tạo đủ 34.271 thực thể mỗi encoder. Quy tắc BERT xây sau 13 lỗi (10 train, 3 dev); cả 3 ca dev có đoạn train tương ứng cùng biên. 34 văn bản ngoài không có hai ký tự này. SecureBERT thay mặt nạ tại 39 vị trí (38 O, 1 I). Đây là kiểm tra biểu diễn, chưa phải điểm dự đoán."
+    ],
+    "conditions": [
+      "Ghi rõ việc thay thế P2, khóa ba quy tắc biên và các lựa chọn huấn luyện mới trước E0. Đối chiếu BERT trên ví dụ độc lập có ký tự liên quan và quy ước biên rõ ràng; rà 6 thay đổi ngoài Gold và vị trí I của SecureBERT. Nếu đổi chính sách, lập phiên bản mới.",
+      "Giữ nguyên Gold, split và evaluator. Chọn checkpoint theo micro-F1 exact dev do bộ chấm trả về, hòa chọn epoch sớm. Báo từng seed và trung bình ± độ lệch chuẩn mẫu; tách kết quả theo nguồn và tình trạng trùng văn bản để diễn giải. Không gộp thí nghiệm 1.024 token hay bảng spaCy 5 seed vào so sánh chính.",
+      "Phiếu AI không thay xác nhận của ba người. Cần đủ hai hồ sơ thật, G0 GPU và G1–G2 chính thức của đúng release, duyệt gate_approval và kiểm tra G3 PASS trước E0. Hai mẫu hiện PENDING, G3 NO_GO."
+    ]
+  },
+  "labels": {
+    "vote": "SUPPORT",
+    "findings": [
+      "Ủng hộ đúng tám nhãn của phiếu làm nhóm phân tích phụ, bao quát chủ thể, hành vi, lỗ hổng, phần mềm, tệp và dấu hiệu. Danh sách khớp đề xuất ngày 16/12 và cờ proposed_priority ngày 17/12. Đây là đề xuất sau pilot, trước E0.",
+      "Số thực thể train/dev: threat-actor 4.456/1.175; identity 4.882/909; attack-pattern 2.152/464; vulnerability 685/127; malware 4.354/736; tool 3.712/514; file 1.492/326; indicator 1.553/141. Tổng là 23.286/28.912 (80,54%) và 4.392/5.359 (81,96%).",
+      "Trong dev, 326/326 file từ APTNER, 129/141 indicator từ CyNER. Có 1.849/4.392 thực thể ưu tiên nằm trong đoạn train trùng nguyên văn từ 80 ký tự. Cả 287 bất đồng cùng biên thuộc tám nhãn, gồm 221 ca dev malware so với train tool và 61 ca dev file so với train malware. Không thể kết luận nguồn nào đúng từ độ trùng."
+    ],
+    "conditions": [
+      "Khóa danh sách trước khi xem E0; báo P/R/F1 và số thực thể theo nhãn, kèm phân tích theo nguồn và bất đồng. Giữ đủ 21 nhãn, 43 thẻ BIO khi học, chấm và chọn checkpoint; không thay Gold bằng đề xuất AI. Nhóm tám không bao gồm location (647 dev)."
+    ]
+  },
+  "checks": [
+    "Đối chiếu SHA-256 của 37 tệp nguồn và 54 tệp riêng ở cả cây làm việc và bản clean_r1; hai phiếu cùng release cbbc66a7dbff189859b7bad89b1d543d0f9c3f92b6f76600b4f0f0368b5cd346. SHA của gói ZIP khớp validation.json.",
+    "Dựng lại 9 dòng từ transformer_protocol.json, so với E0_CONFIG_PARITY_CHECK.csv, e0_plan_only.csv và các mã trong release17/E0_RUN_MATRIX.csv (9 PENDING). Tính lại spaCy 3 seed từ CSV: micro 64,15 ± 0,20; macro 38,96 ± 1,10.",
+    "Đọc toàn bộ kit/data train và dev; đếm trực tiếp biên, khóa, nhãn, nguồn và độ trùng nguyên văn phân biệt hoa/thường. Đối chiếu số đếm với overlap.json và label_agreement.json.",
+    "Chạy tier2_eval_independent.py trong bộ nhớ: Gold đối chiếu chính nó cho micro và macro 100% ở cả hai tập. Ca thử khác khóa, sai nhãn và lặp dự đoán cho TP/FP/FN 1/2/1, micro 40%, macro 50%, bỏ 1 bản lặp; khóa câu lặp bị từ chối.",
+    "Kiểm SHA hồ sơ CPU, 7 cấu hình × 21 nhãn G1 và 120 vết G2 mỗi encoder. Cùng 120 thực thể dev thuộc 84 khóa câu, 52 thuộc tám nhãn. Đúng BIO ở cửa sổ chủ, các token chạm thực thể ở cửa sổ khác đều -100. Đọc G2 tổng hợp và đối chiếu controls.json, g2_mask_delta.csv; không chạy GPU hay E0."
+  ]
+}

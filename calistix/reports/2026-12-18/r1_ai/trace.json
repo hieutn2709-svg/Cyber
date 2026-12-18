@@ -1,0 +1,33 @@
+{
+  "agent": "AI-T",
+  "type": "AI_REVIEW_ONLY",
+  "protocol": {
+    "vote": "CONDITIONAL",
+    "findings": [
+      "Đã tách lại token từ văn bản gốc và dựng lại cửa sổ 510 token nội dung, bước 382. Cả 360/360 vết của 120 thực thể dev trên 84 câu đều khớp Gold, mã token, biên gốc và hiệu lực, chủ sở hữu và BIO. Cả 94 lượt token giao Gold ngoài cửa sổ chủ đều mang -100.",
+      "Mẫu 120 không có ca BERT nới biên. Kiểm riêng toàn bộ câu có U+0008 hoặc U+200D cho thấy 10 lỗi biên train và 3 lỗi dev với offset gốc; sau phép chiếu còn 0. Quy tắc tác động tới 19 token, không chỉ 13 thực thể lỗi.",
+      "SecureBERT có 34 token thuần khoảng trắng riêng biệt, tương ứng 39 lượt trong cửa sổ (27 train, 12 dev). Một token ở train giao Gold. Che giám sát tại các vị trí này có thể làm thay đổi quá trình học dù vẫn khôi phục đúng biên."
+    ],
+    "conditions": [
+      "Ghi rõ việc chấp nhận bản thay thế R1, quy tắc hậu kiểm BERT và mặt nạ SecureBERT. Kèm ca kiểm riêng cho ký tự điều khiển và khoảng trắng khi xét bằng chứng chính thức.",
+      "Hai mẫu vẫn PENDING. Cần người có trách nhiệm xác nhận, chạy G0 trên GPU và G1/G2 chính thức, kiểm lại vết và mã băm trước khi xét G3. Đánh giá AI này không cấp quyền chạy E0."
+    ]
+  },
+  "labels": {
+    "vote": "SUPPORT",
+    "findings": [
+      "Tám nhãn khác nhau, đều thuộc danh mục 21 loại và có mặt ở train, dev lẫn mẫu kiểm. Theo thứ tự train/dev: threat-actor 4.456/1.175, identity 4.882/909, attack-pattern 2.152/464, vulnerability 685/127, malware 4.354/736, tool 3.712/514, file 1.492/326, indicator 1.553/141.",
+      "Nhóm này chiếm 23.286/28.912 thực thể train, 4.392/5.359 thực thể dev và 52/120 trong mẫu phân tầng. Mẫu dùng để xét căn chỉnh, không thể dùng tỷ lệ này để ước lượng chất lượng dự đoán."
+    ],
+    "conditions": [
+      "Đăng ký danh sách trước khi xem kết quả E0. Chỉ dùng tám nhãn để phân tích bổ sung; giữ đủ 21 loại, 43 thẻ BIO và tiêu chí chọn checkpoint theo micro-F1 thực thể khớp chính xác trên toàn dev.",
+      "Công bố số lượng Gold kèm kết quả từng nhãn, đối chiếu riêng các nhầm lẫn tool và malware. Không sửa Gold hoặc đưa nhãn AI vào huấn luyện."
+    ]
+  },
+  "checks": [
+    "SHA-256 manifest R1 cbbc66a7dbff189859b7bad89b1d543d0f9c3f92b6f76600b4f0f0368b5cd346 khớp hai mẫu và ba báo cáo CPU_DIAGNOSTIC. Sáu tệp vết và bảng tổng hợp khớp SHA-256 đã khai báo.",
+    "Đối chiếu độc lập review120.csv với kit/data/dev.jsonl và ba tokenizer lưu trữ qua tokenizers 0.22.1. Mỗi bộ có đủ sample_id 1–120 và chọn cửa sổ khớp chính xác sớm nhất.",
+    "Theo thứ tự RoBERTa, BERT, SecureBERT: số ca nhiều cửa sổ khớp 10/12/10; số mảnh cắt cuối 1/1/0; B 120/120/120; I 700/824/715; -100 ngoài chủ 24/48/22. Tổng cộng 2.693 lượt token giao Gold, gồm 426 lượt có biên hiệu lực khác biên gốc của SecureBERT.",
+    "Đếm riêng train/dev từ kit, kiểm các câu có ký tự điều khiển của BERT và toàn bộ token chỉ chứa khoảng trắng của SecureBERT. Đã phân biệt vị trí trong câu với lượt lặp do chồng cửa sổ."
+  ]
+}

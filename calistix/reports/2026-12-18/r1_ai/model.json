@@ -1,0 +1,34 @@
+{
+  "agent": "AI-M",
+  "type": "AI_REVIEW_ONLY",
+  "protocol": {
+    "vote": "CONDITIONAL",
+    "findings": [
+      "Chấp nhận có điều kiện phương án thay thế P2-R1. Cả 9 cấu hình đúng kế hoạch: RoBERTa, BERT cased, SecureBERT2.0 × seed 1, 42, 2026; Softmax FP32, 512 gồm 2 token đặc biệt, chồng 128, bước 382. Chọn theo micro-F1 thực thể dev của bộ chấm chuẩn, hòa giữ epoch sớm hơn.",
+      "RoBERTa giữ biên gốc. BERT mở rộng biên ngoài U+0008/U+200D ở 19 token, khắc phục 10 lỗi train và 3 lỗi dev đã biết; đây là hiệu chỉnh hậu kiểm. Sau trim, SecureBERT che thêm 34 token khoảng trắng tính theo vị trí trong câu, tương ứng 39 vị trí trong các cửa sổ (27 train, 12 dev) thay đổi nhãn giám sát.",
+      "Ở dev, 407/420/403 thực thể lần lượt trên RoBERTa/BERT/SecureBERT có ít nhất một token được suy luận ở cửa sổ khác cửa sổ nhận nhãn Gold, trong đó 4/14/12 thực thể lấy token từ hai cửa sổ. Đây là khác biệt giữa quy tắc huấn luyện và suy luận, chưa phải lỗi dự đoán.",
+      "G0 dùng 2 mẫu, một bước cập nhật và nạp lại trọng số. Khi mô phỏng thứ tự epoch 1 của cả 3 seed, mỗi seed có 9/11/9 lô 8×512 sau đệm. G0 hiện chưa chứng minh đủ bộ nhớ cho E0 hay khả năng tiếp tục từ trạng thái optimizer, scheduler và RNG."
+    ],
+    "conditions": [
+      "Khóa và công bố rõ ba chính sách biên, quy tắc ghép theo chỉ số token và cách xử lý hòa; kiểm tra riêng dự đoán tại chỗ nối cửa sổ khi có kết quả dev, không dùng Gold để chọn cửa sổ.",
+      "Trên một GPU CUDA, chạy G0 mới cho cả ba revision; kiểm SHA trọng số và cấu hình cùng các khóa thiếu/thừa. Thử riêng tải 8×512 và khôi phục đúng bước, trạng thái optimizer, scheduler và RNG trước E0. Không tự giảm batch hoặc đổi độ chính xác.",
+      "Cần xác nhận của ba người thật, G1/G2 chính thức sau G0 và phê duyệt G3 riêng. Các phép kiểm CPU không mở E0."
+    ]
+  },
+  "labels": {
+    "vote": "SUPPORT",
+    "findings": [
+      "Ủng hộ đăng ký trước threat-actor, identity, attack-pattern, vulnerability, malware, tool, file, indicator để báo cáo riêng. Cả tám có Gold ở train và dev, tổng 23.286/28.912 lượt train và 4.392/5.359 lượt dev; ánh xạ B/I thống nhất ở cả ba cấu hình.",
+      "Số lượt không thể hiện số câu độc lập: 127 lượt vulnerability tập trung trong 36 câu dev; 326 lượt file trong 66 câu dev."
+    ],
+    "conditions": [
+      "Giữ đủ 21 loại và 43 thẻ BIO khi học và chấm, giữ nguyên Gold và tiêu chí chọn checkpoint. Báo cáo P/R/F1, số lượt Gold và số câu theo nhãn; tám nhãn không thay thế micro/macro toàn bộ dev."
+    ]
+  },
+  "checks": [
+    "Kiểm SHA bằng contents(): cbbc66a7dbff189859b7bad89b1d543d0f9c3f92b6f76600b4f0f0368b5cd346. Đối chiếu E0_CONFIG_PARITY_CHECK.csv với e0_plan_only.csv: 9/9 dòng khớp sau khi bỏ duy nhất cột status.",
+    "Đối chiếu hai chiều id2label/label2id và miền ID tokenizer với archive/ckr, ckb, cks. Tái dựng hai đầu vào G0 dài lần lượt [512,45], [512,56], [512,43] trước khi đệm.",
+    "Chạy lại Pipeline.windows và assign_labels trong bộ nhớ trên 14.103 câu train và 1.385 câu dev mỗi encoder: 34.271/34.271 thực thể khôi phục đúng, 0 xung đột, 0 cửa sổ thiếu toàn bộ giám sát. Đếm vị trí khác biệt bằng cách đối chiếu owner_window và owners theo chỉ số token.",
+    "Chỉ kiểm CPU và đọc mã; không tải encoder, không chạy G0 CUDA, không huấn luyện E0, không xác nhận thay người ký."
+  ]
+}

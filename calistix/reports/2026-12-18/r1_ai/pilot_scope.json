@@ -1,0 +1,24 @@
+{
+  "dev_records_marked": 30,
+  "evaluator_sha256": "b7d164107b2f997772dcdf236a4a7d8182244b5842bfe1a234a062a7cee1a4a6",
+  "focus": [
+    "threat-actor",
+    "identity",
+    "attack-pattern",
+    "vulnerability",
+    "malware",
+    "tool",
+    "file",
+    "indicator"
+  ],
+  "inputs": {
+    "dev": "7869c17378f23cc0ebf5ebc2932f414999ec6db8d8f3074a729e15bf9ee29462",
+    "train": "ba267cd227359e6803eee523d65de2f97de33b92d1a9067afc4503eb9587c863"
+  },
+  "original_sha256": "bcbbacbd191eb4afadfa74164453aa74f320ce4cbae8b12a02303daf8ef3b93e",
+  "rule": "Flag whole dev rows strictly containing an entire verbatim train row of >=80 characters. Case sensitive. other80 is the complement, not a holdout. Filter Gold and predictions by label set before scoring; deltas use displayed rounded scores. No re-training.",
+  "run_id": "4bf5628c94d340ebad23f5471cd761e6",
+  "scope": "POST_HOC_DEV_DIAGNOSTIC_ONLY",
+  "train_records_matched": 767,
+  "window_sha256": "b1535e38cc7ab1c82bc49d7d5eae0274d4e8eca956d2fe534aaf8bd58b88530a"
+}

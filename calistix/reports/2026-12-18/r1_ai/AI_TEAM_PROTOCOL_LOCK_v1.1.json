@@ -1,0 +1,76 @@
+{
+  "ai_consensus": "CONDITIONAL",
+  "attestation_count": 0,
+  "can_authorize_g3": false,
+  "data_limit": "Báo riêng các dòng trùng, độ dài và nguồn. Không diễn giải chênh lệch pilot như hiệu quả trên dữ liệu mới.",
+  "date_ict": "2026-12-18",
+  "decision_limit": "Các agent AI đọc riêng cùng hồ sơ. Không phải đánh giá độc lập của con người hoặc chữ ký.",
+  "e0_runs": 0,
+  "formal_status": "PENDING",
+  "gate": "NO_GO",
+  "implementation": "P2-R1_RECONSTRUCTED",
+  "kind": "AI_REVIEW_ONLY",
+  "matrix_rows": 9,
+  "offset_policy": {
+    "bert": "outer_control_projection",
+    "roberta": "raw",
+    "securebert": "trim_mask_space"
+  },
+  "proposed_adoption": "CONDITIONAL",
+  "proposed_use": "Dùng R1 có điều kiện để kiểm định nội bộ; chưa nhận là bản gốc hoặc kết quả holdout.",
+  "protocol": "T2-N2-2026-11-10-v1.1",
+  "release": "cbbc66a7dbff189859b7bad89b1d543d0f9c3f92b6f76600b4f0f0368b5cd346",
+  "reviews": {
+    "AI-M": {
+      "conditions": [
+        "Khóa và công bố rõ ba chính sách biên, quy tắc ghép theo chỉ số token và cách xử lý hòa; kiểm tra riêng dự đoán tại chỗ nối cửa sổ khi có kết quả dev, không dùng Gold để chọn cửa sổ.",
+        "Trên một GPU CUDA, chạy G0 mới cho cả ba revision; kiểm SHA trọng số và cấu hình cùng các khóa thiếu/thừa. Thử riêng tải 8×512 và khôi phục đúng bước, trạng thái optimizer, scheduler và RNG trước E0. Không tự giảm batch hoặc đổi độ chính xác.",
+        "Cần xác nhận của ba người thật, G1/G2 chính thức sau G0 và phê duyệt G3 riêng. Các phép kiểm CPU không mở E0."
+      ],
+      "findings": [
+        "Chấp nhận có điều kiện phương án thay thế P2-R1. Cả 9 cấu hình đúng kế hoạch: RoBERTa, BERT cased, SecureBERT2.0 × seed 1, 42, 2026; Softmax FP32, 512 gồm 2 token đặc biệt, chồng 128, bước 382. Chọn theo micro-F1 thực thể dev của bộ chấm chuẩn, hòa giữ epoch sớm hơn.",
+        "RoBERTa giữ biên gốc. BERT mở rộng biên ngoài U+0008/U+200D ở 19 token, khắc phục 10 lỗi train và 3 lỗi dev đã biết; đây là hiệu chỉnh hậu kiểm. Sau trim, SecureBERT che thêm 34 token khoảng trắng tính theo vị trí trong câu, tương ứng 39 vị trí trong các cửa sổ (27 train, 12 dev) thay đổi nhãn giám sát.",
+        "Ở dev, 407/420/403 thực thể lần lượt trên RoBERTa/BERT/SecureBERT có ít nhất một token được suy luận ở cửa sổ khác cửa sổ nhận nhãn Gold, trong đó 4/14/12 thực thể lấy token từ hai cửa sổ. Đây là khác biệt giữa quy tắc huấn luyện và suy luận, chưa phải lỗi dự đoán.",
+        "G0 dùng 2 mẫu, một bước cập nhật và nạp lại trọng số. Khi mô phỏng thứ tự epoch 1 của cả 3 seed, mỗi seed có 9/11/9 lô 8×512 sau đệm. G0 hiện chưa chứng minh đủ bộ nhớ cho E0 hay khả năng tiếp tục từ trạng thái optimizer, scheduler và RNG."
+      ],
+      "vote": "CONDITIONAL"
+    },
+    "AI-P": {
+      "conditions": [
+        "Ghi rõ việc thay thế P2, khóa ba quy tắc biên và các lựa chọn huấn luyện mới trước E0. Đối chiếu BERT trên ví dụ độc lập có ký tự liên quan và quy ước biên rõ ràng; rà 6 thay đổi ngoài Gold và vị trí I của SecureBERT. Nếu đổi chính sách, lập phiên bản mới.",
+        "Giữ nguyên Gold, split và evaluator. Chọn checkpoint theo micro-F1 exact dev do bộ chấm trả về, hòa chọn epoch sớm. Báo từng seed và trung bình ± độ lệch chuẩn mẫu; tách kết quả theo nguồn và tình trạng trùng văn bản để diễn giải. Không gộp thí nghiệm 1.024 token hay bảng spaCy 5 seed vào so sánh chính.",
+        "Phiếu AI không thay xác nhận của ba người. Cần đủ hai hồ sơ thật, G0 GPU và G1–G2 chính thức của đúng release, duyệt gate_approval và kiểm tra G3 PASS trước E0. Hai mẫu hiện PENDING, G3 NO_GO."
+      ],
+      "findings": [
+        "Ủng hộ dùng P2-R1 để so sánh nội bộ trên dev nếu nhóm chấp nhận bản dựng lại và các lựa chọn mới. Cả 9 cấu hình, mỗi cấu hình 16 trường, khớp v1.1 và e0_plan_only.csv sau khi bỏ status. Ba encoder × seed 1/42/2026; Softmax FP32, 512 gồm 2 token đặc biệt, chồng 128, bước 382.",
+        "Gold và bộ chấm khớp SHA-256. Train: 14.103 câu, 28.912 thực thể; dev: 1.385 câu, 5.359 thực thể. Không phát hiện khóa trùng, biên sai, thực thể lặp hoặc chồng nhau trong từng câu. Bộ chấm so khớp tập (source:sent_id, đầu, cuối, nhãn) theo chỉ số Unicode, không tính điểm cuối. Macro lấy trung bình F1 từng nhãn có Gold sau khi làm tròn từng F1 đến hai chữ số.",
+        "Không trùng toàn bộ dòng giữa hai tập nhưng 767 dòng train từ 80 ký tự xuất hiện nguyên văn trong 30 dòng dev. Có 2.203/5.359 thực thể dev nằm trọn trong các đoạn này. Không có ID tài liệu gốc; không suy rộng điểm dev thành kết quả kiểm thử độc lập.",
+        "CPU cho thấy RoBERTa dùng biên gốc, BERT mở rộng biên quanh U+0008/U+200D, SecureBERT cắt khoảng trắng ở biên và bỏ giám sát token chỉ có khoảng trắng đều tái tạo đủ 34.271 thực thể mỗi encoder. Quy tắc BERT xây sau 13 lỗi (10 train, 3 dev); cả 3 ca dev có đoạn train tương ứng cùng biên. 34 văn bản ngoài không có hai ký tự này. SecureBERT thay mặt nạ tại 39 vị trí (38 O, 1 I). Đây là kiểm tra biểu diễn, chưa phải điểm dự đoán."
+      ],
+      "vote": "CONDITIONAL"
+    },
+    "AI-T": {
+      "conditions": [
+        "Ghi rõ việc chấp nhận bản thay thế R1, quy tắc hậu kiểm BERT và mặt nạ SecureBERT. Kèm ca kiểm riêng cho ký tự điều khiển và khoảng trắng khi xét bằng chứng chính thức.",
+        "Hai mẫu vẫn PENDING. Cần người có trách nhiệm xác nhận, chạy G0 trên GPU và G1/G2 chính thức, kiểm lại vết và mã băm trước khi xét G3. Đánh giá AI này không cấp quyền chạy E0."
+      ],
+      "findings": [
+        "Đã tách lại token từ văn bản gốc và dựng lại cửa sổ 510 token nội dung, bước 382. Cả 360/360 vết của 120 thực thể dev trên 84 câu đều khớp Gold, mã token, biên gốc và hiệu lực, chủ sở hữu và BIO. Cả 94 lượt token giao Gold ngoài cửa sổ chủ đều mang -100.",
+        "Mẫu 120 không có ca BERT nới biên. Kiểm riêng toàn bộ câu có U+0008 hoặc U+200D cho thấy 10 lỗi biên train và 3 lỗi dev với offset gốc; sau phép chiếu còn 0. Quy tắc tác động tới 19 token, không chỉ 13 thực thể lỗi.",
+        "SecureBERT có 34 token thuần khoảng trắng riêng biệt, tương ứng 39 lượt trong cửa sổ (27 train, 12 dev). Một token ở train giao Gold. Che giám sát tại các vị trí này có thể làm thay đổi quá trình học dù vẫn khôi phục đúng biên."
+      ],
+      "vote": "CONDITIONAL"
+    }
+  },
+  "source_document": "TEAM_PROTOCOL_LOCK_v1.1.json",
+  "source_sha256": "7340a8bd272c37f3c7b37b7d636d83f1797fd85a880cfd2dfb9ff0677db82ed0",
+  "unresolved": [
+    "Ba xác nhận thực về bản thay thế và danh sách nhãn",
+    "G0 CUDA từng encoder, kiểm tải và khôi phục",
+    "G1 và G2 chính thức; xem lại ngoại lệ ngoài 120 mẫu",
+    "Nghiệm thu riêng tại G3 trước E0"
+  ],
+  "votes": {
+    "CONDITIONAL": 3
+  }
+}

@@ -7,6 +7,10 @@ Ba lượt đọc độc lập theo vai trò cho mỗi phiếu, cùng nền tả
 - Hai lượt rà nguồn [S1](sources_1.json), [S2](sources_2.json) kiểm 34 mã văn bản, [đánh giá 5 cặp](source_adjudication.csv), nhất trí 4 cặp. Không đo đồng thuận trên toàn bộ 561 cặp. A16 và A20 có liên hệ trích dẫn nhưng khác chiến dịch. [Phương án chính](external_candidates.csv) giữ chung khi tái lấy mẫu, phương án độ nhạy tách riêng (28 và 29 cụm dự kiến). Chưa gán nhãn, chưa chấm hoặc chứng minh độc lập.
 - [Thử T4 trên đầu vào giả lập](CaliSTIX_R1_GPU_Check.ipynb) thử kích thước 8 × 512 ở FP32, lưu trạng thái rồi so sánh bước kế tiếp trực tiếp và sau khôi phục (loss, norm, LR, bước, RNG và SHA trọng số đầu phân loại). Mô hình khởi tạo ngẫu nhiên, không dùng Drive và không ghi bằng chứng chính thức. MATCH chỉ so các trường trên, không kiểm mọi tensor hoặc khả năng khôi phục sau mất phiên thực. Không thay cho G0, G3 hoặc E0.
 
+## Kết quả kiểm tra T4 ngày 18/12
+
+[Bản ghi JSON](CaliSTIX_R1_GPU_DIAGNOSTIC.json) có SHA-256 `9676c5cdae9cb8abfa76db92910dd7c0f05a0a09577873cbf44e2d3f5041a505`. Sau khi nhận phiếu AI, đã thử trên Tesla T4, PyTorch 2.14.1+cu130, Transformers 4.57.3. Cả ba khớp các trường tại bước 2; bộ nhớ cấp phát đỉnh do PyTorch ghi nhận lần lượt 6,45 / 6,26 / 7,65 GiB (RoBERTa / BERT / SecureBERT). Tệp được dựng lại từ các trường in trong notebook đã lưu; mã băm khớp từng byte với JSON do Colab tạo. Chỉ dùng dữ liệu tổng hợp và trọng số ngẫu nhiên. Phép kiểm này xử lý yêu cầu thử tải giả lập của AI-M. G0 với trọng số thật vẫn chưa chạy.
+
 ## Kết quả bổ sung dùng trong bản thảo
 
 We re-scored the two archived predictions from the same RoBERTa pilot (seed 1, 256-token limit) without retraining. The eight focal types were selected after the pilot for descriptive analysis, not for checkpoint selection. We filtered both references and predictions by type before computing exact span-and-type micro-F1. The 80-character screen flags a development row if it strictly contains a full, case-sensitive training row of at least 80 characters.

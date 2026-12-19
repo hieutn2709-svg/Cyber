@@ -1,0 +1,53 @@
+{
+  "scope": "POST_PILOT_TOKENIZER_DIAGNOSTIC_ONLY",
+  "G3": "NO_GO",
+  "official_E0": "NOT_RUN",
+  "encoder": "securebert",
+  "model": "cisco-ai/SecureBERT2.0-base",
+  "revision": "dfd18e09f1a0e7b660b2a3fcf4030252c3e08dfa",
+  "backend_serialization_sha256": "f64652c0d4292921662f8a34068ed38c9db4a8e78daae667eaff88a30494ef8b",
+  "script_sha256": "441f5892fb34f5662f1217ec4936a9617542a61464d9b5cd8f60d148ffacc2c4",
+  "transformers": "4.57.3",
+  "tokenizers": "0.22.1",
+  "alignment": "SECUREBERT_LEADING_WHITESPACE_TRIM_V1",
+  "files": {
+    "data/train.jsonl": "ba267cd227359e6803eee523d65de2f97de33b92d1a9067afc4503eb9587c863",
+    "data/dev.jsonl": "7869c17378f23cc0ebf5ebc2932f414999ec6db8d8f3074a729e15bf9ee29462",
+    "configs/labels.json": "caf5de7c75d27f05af1d3a36cd45b5e20fd4cf09fcc6c87d43ec6abefda1f459"
+  },
+  "max_length": 512,
+  "overlap": 128,
+  "splits": {
+    "train": {
+      "counts": {
+        "rows": 14103,
+        "windows": 14112,
+        "gold": 28912,
+        "ordinal_proof_rows": 14103,
+        "collisions": 0,
+        "legacy_offset_events": 2,
+        "pass": 28912,
+        "fail": 0
+      },
+      "issues": {},
+      "controls": {},
+      "examples": []
+    },
+    "dev": {
+      "counts": {
+        "rows": 1385,
+        "windows": 1454,
+        "gold": 5359,
+        "ordinal_proof_rows": 1385,
+        "collisions": 0,
+        "legacy_offset_events": 0,
+        "pass": 5359,
+        "fail": 0
+      },
+      "issues": {},
+      "controls": {},
+      "examples": []
+    }
+  },
+  "seconds": 44.037
+}

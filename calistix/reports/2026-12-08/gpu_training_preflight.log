@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2e6e3d9a747e/calistix_import/pilot/train_pilot.py", line 134, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/2e6e3d9a747e/calistix_import/pilot/train_pilot.py", line 34, in main
+    if not torch.cuda.is_available():raise RuntimeError('GPU required; select T4 in Colab')
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: GPU required; select T4 in Colab

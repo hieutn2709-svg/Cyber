@@ -1,0 +1,6 @@
+a,b,AI_S1,AI_S2,agreement,shared_evidence,event_relation,proposed_block,sensitivity_block,ruling
+A02,A05,LINK,LINK,1,YES,SHARED_OBSERVATION,SAME,SAME,Có quan sát chung; không nhập văn bản thành một hoặc kết luận hai bài hoàn toàn trùng.
+A02,A12,LINK,LINK,1,YES,SHARED_OBSERVATION,SAME,SAME,Có quan sát chung; không nhập văn bản thành một hoặc kết luận hai bài hoàn toàn trùng.
+A05,A12,LINK,LINK,1,YES,SHARED_OBSERVATION,SAME,SAME,Có quan sát chung; không nhập văn bản thành một hoặc kết luận hai bài hoàn toàn trùng.
+A16,A20,DISTINCT,LINK,0,YES,DISTINCT_CAMPAIGNS,SAME,SEPARATE,"Khác đợt, A20 dẫn lại A16: dùng chung cụm chính, tách ở phân tích độ nhạy."
+A24,A25,LINK,LINK,1,YES,SHARED_OBSERVATION,SAME,SAME,Có quan sát chung; không nhập văn bản thành một hoặc kết luận hai bài hoàn toàn trùng.

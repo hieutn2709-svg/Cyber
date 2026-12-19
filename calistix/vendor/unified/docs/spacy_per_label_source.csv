@@ -1,0 +1,22 @@
+﻿label,dev_support,P_mean,R_mean,F1_mean,F1_std,F1_seed1,F1_seed42,F1_seed2026,note
+threat-actor,1175,84.87,80.97,82.87,0.54,82.55,82.57,83.49,
+location,647,80.28,82.33,81.29,0.5,80.72,81.48,81.66,
+vulnerability,127,82.0,72.7,77.06,0.34,77.45,76.86,76.86,
+identity,909,69.87,67.26,68.53,1.02,67.42,69.42,68.74,
+software,164,66.98,61.39,64.06,1.76,64.97,62.03,65.18,
+attack-pattern,464,64.99,59.27,61.95,0.37,62.08,61.54,62.24,
+file,326,68.28,53.48,59.97,1.4,58.48,60.17,61.25,
+domain-name,20,59.42,60.0,58.1,1.21,57.14,59.46,57.69,"support<30: bien dong lon, thong ke yeu"
+indicator,141,63.05,46.34,53.32,3.06,55.12,55.06,49.79,
+malware,736,54.86,39.22,45.58,1.16,44.41,46.73,45.61,
+ipv4-addr,9,29.09,55.56,37.75,6.69,45.45,33.33,34.48,"support<30: bien dong lon, thong ke yeu"
+network-traffic,49,57.46,24.49,34.08,3.7,32.84,31.17,38.24,
+tool,514,31.56,34.82,33.1,0.66,32.36,33.64,33.3,
+infrastructure,21,21.15,11.11,14.4,2.99,17.65,13.79,11.76,"support<30: bien dong lon, thong ke yeu"
+campaign,12,20.56,11.11,13.93,3.75,11.11,12.5,18.18,"support<30: bien dong lon, thong ke yeu"
+observed-data,9,15.87,7.41,9.72,8.67,12.5,0.0,16.67,"support<30: bien dong lon, thong ke yeu"
+url,1,5.56,33.33,9.52,16.49,28.57,0.0,0.0,"support<30: bien dong lon, thong ke yeu"
+course-of-action,9,12.5,7.41,9.05,8.04,0.0,11.76,15.38,"support<30: bien dong lon, thong ke yeu"
+intrusion-set,10,4.76,3.33,3.92,6.79,0.0,0.0,11.76,"support<30: bien dong lon, thong ke yeu"
+email-addr,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"support<30: bien dong lon, thong ke yeu"
+malware-analysis,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"support<30: bien dong lon, thong ke yeu"

@@ -1,0 +1,174 @@
+{
+  "ai_consensus": "SUPPORT",
+  "all_labels": 21,
+  "attestation_count": 0,
+  "bio_tags": 43,
+  "can_authorize_g3": false,
+  "date_ict": "2026-12-18",
+  "decision_limit": "Các agent AI đọc riêng cùng hồ sơ. Không phải đánh giá độc lập của con người hoặc chữ ký.",
+  "e0_runs": 0,
+  "formal_status": "PENDING",
+  "gate": "NO_GO",
+  "implementation": "P2-R1_RECONSTRUCTED",
+  "key_labels": [
+    "threat-actor",
+    "identity",
+    "attack-pattern",
+    "vulnerability",
+    "malware",
+    "tool",
+    "file",
+    "indicator"
+  ],
+  "kind": "AI_REVIEW_ONLY",
+  "protocol": "T2-N2-2026-11-10-v1.1",
+  "release": "cbbc66a7dbff189859b7bad89b1d543d0f9c3f92b6f76600b4f0f0368b5cd346",
+  "reporting": "SECONDARY_ONLY_POST_PILOT_PRE_E0",
+  "reviews": {
+    "AI-M": {
+      "conditions": [
+        "Giữ đủ 21 loại và 43 thẻ BIO khi học và chấm, giữ nguyên Gold và tiêu chí chọn checkpoint. Báo cáo P/R/F1, số lượt Gold và số câu theo nhãn; tám nhãn không thay thế micro/macro toàn bộ dev."
+      ],
+      "findings": [
+        "Ủng hộ đăng ký trước threat-actor, identity, attack-pattern, vulnerability, malware, tool, file, indicator để báo cáo riêng. Cả tám có Gold ở train và dev, tổng 23.286/28.912 lượt train và 4.392/5.359 lượt dev; ánh xạ B/I thống nhất ở cả ba cấu hình.",
+        "Số lượt không thể hiện số câu độc lập: 127 lượt vulnerability tập trung trong 36 câu dev; 326 lượt file trong 66 câu dev."
+      ],
+      "vote": "SUPPORT"
+    },
+    "AI-P": {
+      "conditions": [
+        "Khóa danh sách trước khi xem E0; báo P/R/F1 và số thực thể theo nhãn, kèm phân tích theo nguồn và bất đồng. Giữ đủ 21 nhãn, 43 thẻ BIO khi học, chấm và chọn checkpoint; không thay Gold bằng đề xuất AI. Nhóm tám không bao gồm location (647 dev)."
+      ],
+      "findings": [
+        "Ủng hộ đúng tám nhãn của phiếu làm nhóm phân tích phụ, bao quát chủ thể, hành vi, lỗ hổng, phần mềm, tệp và dấu hiệu. Danh sách khớp đề xuất ngày 16/12 và cờ proposed_priority ngày 17/12. Đây là đề xuất sau pilot, trước E0.",
+        "Số thực thể train/dev: threat-actor 4.456/1.175; identity 4.882/909; attack-pattern 2.152/464; vulnerability 685/127; malware 4.354/736; tool 3.712/514; file 1.492/326; indicator 1.553/141. Tổng là 23.286/28.912 (80,54%) và 4.392/5.359 (81,96%).",
+        "Trong dev, 326/326 file từ APTNER, 129/141 indicator từ CyNER. Có 1.849/4.392 thực thể ưu tiên nằm trong đoạn train trùng nguyên văn từ 80 ký tự. Cả 287 bất đồng cùng biên thuộc tám nhãn, gồm 221 ca dev malware so với train tool và 61 ca dev file so với train malware. Không thể kết luận nguồn nào đúng từ độ trùng."
+      ],
+      "vote": "SUPPORT"
+    },
+    "AI-T": {
+      "conditions": [
+        "Đăng ký danh sách trước khi xem kết quả E0. Chỉ dùng tám nhãn để phân tích bổ sung; giữ đủ 21 loại, 43 thẻ BIO và tiêu chí chọn checkpoint theo micro-F1 thực thể khớp chính xác trên toàn dev.",
+        "Công bố số lượng Gold kèm kết quả từng nhãn, đối chiếu riêng các nhầm lẫn tool và malware. Không sửa Gold hoặc đưa nhãn AI vào huấn luyện."
+      ],
+      "findings": [
+        "Tám nhãn khác nhau, đều thuộc danh mục 21 loại và có mặt ở train, dev lẫn mẫu kiểm. Theo thứ tự train/dev: threat-actor 4.456/1.175, identity 4.882/909, attack-pattern 2.152/464, vulnerability 685/127, malware 4.354/736, tool 3.712/514, file 1.492/326, indicator 1.553/141.",
+        "Nhóm này chiếm 23.286/28.912 thực thể train, 4.392/5.359 thực thể dev và 52/120 trong mẫu phân tầng. Mẫu dùng để xét căn chỉnh, không thể dùng tỷ lệ này để ước lượng chất lượng dự đoán."
+      ],
+      "vote": "SUPPORT"
+    }
+  },
+  "rule": "Báo từng nhãn với P/R/F1 và số lượng; chọn checkpoint bằng micro-F1 toàn bộ dev 21 loại.",
+  "source_document": "key_labels_approval_v1.1.json",
+  "source_sha256": "aaafca48fde1ad9ce4068b08b87396bbcc951f0d3d4a3086ed8bab95adb78e1c",
+  "support": [
+    {
+      "APTNER": "1006",
+      "Attacker": "31",
+      "CyNER": "0",
+      "DNRTI": "138",
+      "dev": "1175",
+      "dev_rows": "329",
+      "focus": "1",
+      "inside80": "579",
+      "label": "threat-actor",
+      "train": "4456",
+      "train_rows": "3580"
+    },
+    {
+      "APTNER": "721",
+      "Attacker": "51",
+      "CyNER": "33",
+      "DNRTI": "104",
+      "dev": "909",
+      "dev_rows": "290",
+      "focus": "1",
+      "inside80": "392",
+      "label": "identity",
+      "train": "4882",
+      "train_rows": "3014"
+    },
+    {
+      "APTNER": "395",
+      "Attacker": "25",
+      "CyNER": "0",
+      "DNRTI": "44",
+      "dev": "464",
+      "dev_rows": "155",
+      "focus": "1",
+      "inside80": "225",
+      "label": "attack-pattern",
+      "train": "2152",
+      "train_rows": "1701"
+    },
+    {
+      "APTNER": "115",
+      "Attacker": "4",
+      "CyNER": "8",
+      "DNRTI": "0",
+      "dev": "127",
+      "dev_rows": "36",
+      "focus": "1",
+      "inside80": "78",
+      "label": "vulnerability",
+      "train": "685",
+      "train_rows": "479"
+    },
+    {
+      "APTNER": "607",
+      "Attacker": "11",
+      "CyNER": "104",
+      "DNRTI": "14",
+      "dev": "736",
+      "dev_rows": "283",
+      "focus": "1",
+      "inside80": "258",
+      "label": "malware",
+      "train": "4354",
+      "train_rows": "3057"
+    },
+    {
+      "APTNER": "408",
+      "Attacker": "16",
+      "CyNER": "0",
+      "DNRTI": "90",
+      "dev": "514",
+      "dev_rows": "256",
+      "focus": "1",
+      "inside80": "107",
+      "label": "tool",
+      "train": "3712",
+      "train_rows": "2468"
+    },
+    {
+      "APTNER": "326",
+      "Attacker": "0",
+      "CyNER": "0",
+      "DNRTI": "0",
+      "dev": "326",
+      "dev_rows": "66",
+      "focus": "1",
+      "inside80": "210",
+      "label": "file",
+      "train": "1492",
+      "train_rows": "948"
+    },
+    {
+      "APTNER": "0",
+      "Attacker": "12",
+      "CyNER": "129",
+      "DNRTI": "0",
+      "dev": "141",
+      "dev_rows": "82",
+      "focus": "1",
+      "inside80": "0",
+      "label": "indicator",
+      "train": "1553",
+      "train_rows": "656"
+    }
+  ],
+  "update_gold": false,
+  "votes": {
+    "SUPPORT": 3
+  }
+}

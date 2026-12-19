@@ -1,0 +1,23 @@
+[
+  "file",
+  "threat-actor",
+  "identity",
+  "malware",
+  "tool",
+  "attack-pattern",
+  "ipv4-addr",
+  "location",
+  "domain-name",
+  "software",
+  "url",
+  "vulnerability",
+  "email-addr",
+  "indicator",
+  "network-traffic",
+  "infrastructure",
+  "observed-data",
+  "course-of-action",
+  "malware-analysis",
+  "intrusion-set",
+  "campaign"
+]

@@ -1,0 +1,7 @@
+reference,policy,tp,fp,fn,P,R,micro_F1,macro_F1
+original,prefix,1737,1422,3622,54.99,32.41,40.78,26.64
+original,window,3042,2566,2317,54.24,56.76,55.48,32.12
+conflicts_only,prefix,1742,1417,3617,55.14,32.51,40.9,26.68
+conflicts_only,window,3076,2532,2283,54.85,57.4,56.1,32.47
+full_reference,prefix,1741,1418,3618,55.11,32.49,40.88,26.55
+full_reference,window,3077,2531,2282,54.87,57.42,56.11,32.35

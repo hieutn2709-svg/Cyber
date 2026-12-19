@@ -1,0 +1,38 @@
+{
+  "scope": "SYNTHETIC_ONLY",
+  "real_weights": false,
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3",
+  "shape": [
+    8,
+    512
+  ],
+  "precision": "fp32",
+  "models": {
+    "roberta": {
+      "result": "MATCH",
+      "peak_bytes": 6921880064,
+      "mismatches": [],
+      "step": 2,
+      "weights": "RANDOM",
+      "inputs": "SYNTHETIC"
+    },
+    "bert": {
+      "result": "MATCH",
+      "peak_bytes": 6721942016,
+      "mismatches": [],
+      "step": 2,
+      "weights": "RANDOM",
+      "inputs": "SYNTHETIC"
+    },
+    "securebert": {
+      "result": "MATCH",
+      "peak_bytes": 8217469952,
+      "mismatches": [],
+      "step": 2,
+      "weights": "RANDOM",
+      "inputs": "SYNTHETIC"
+    }
+  }
+}

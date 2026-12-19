@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calistix-tier2-unified-research"
+version = "1.0.0"
+description = "Auditable CTI Tier 2 NER research integration, no production authorization"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tier2_unified*", "vendor*"]

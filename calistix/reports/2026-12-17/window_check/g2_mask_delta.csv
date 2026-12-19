@@ -1,0 +1,8 @@
+encoder,split,candidate,alternative,positions
+bert,dev,MASK,B,3
+bert,dev,MASK,I,4
+bert,train,MASK,B,10
+bert,train,MASK,I,27
+securebert,dev,O,MASK,12
+securebert,train,I,MASK,1
+securebert,train,O,MASK,26

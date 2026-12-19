@@ -1,0 +1,35 @@
+{
+  "agent": "AI-S2",
+  "pairs": [
+    {
+      "a": "A02",
+      "b": "A05",
+      "vote": "LINK",
+      "reason": "A02 ghi nhận bộ tạo Babuk được công bố trong tháng 6/2021. Mục Babuk’s Fallout của A05 nhắc lại lần công bố bản cũ sau khi nhóm đổi hướng, tách biệt với vụ lộ mã nguồn ngày 3/9."
+    },
+    {
+      "a": "A02",
+      "b": "A12",
+      "vote": "LINK",
+      "reason": "A02 ghi nhận bộ tạo Babuk xuất hiện công khai trong tháng 6/2021. A12 ngày 5/7 phân tích mẫu rò rỉ tuần trước đó; thời điểm và mô tả của hai bên cùng chỉ về đợt cuối tháng 6."
+    },
+    {
+      "a": "A05",
+      "b": "A12",
+      "vote": "LINK",
+      "reason": "Cả hai cùng ghi nhận Babuk đổi hướng rồi bộ tạo phiên bản cũ xuất hiện công khai. A12 phân tích mẫu đầu tháng 7; A05 kể lại sự kiện này trong lịch sử hình thành Groove. Hai bài khác nhau về cách quy trách nhiệm công bố."
+    },
+    {
+      "a": "A16",
+      "b": "A20",
+      "vote": "LINK",
+      "reason": "A20 dẫn trực tiếp A16 khi nhắc lại quan sát trước đó của Proofpoint về TA575. Hai bài dùng chung một phần bằng chứng trong chuỗi theo dõi, dù đợt Squid Game ngày 27/10 và các đợt lễ từ 24/11/2021 là các chiến dịch riêng."
+    },
+    {
+      "a": "A24",
+      "b": "A25",
+      "vote": "LINK",
+      "reason": "A24 và A25 cùng dẫn báo cáo về chiến dịch APT28 tháng 8/2020 khi nói đến liên hệ với ReconHellcat. A25 còn dẫn trực tiếp A24 trong mục ReconHellcat. Phần trùng là quan sát cụ thể của QuoIntelligence."
+    }
+  ]
+}

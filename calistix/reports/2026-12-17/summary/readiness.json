@@ -1,0 +1,68 @@
+{
+  "assignment_status": "DRAFT_AWAITING_PERSON1_APPROVAL",
+  "attestations_required_by_handover": 3,
+  "e0_runs_started_by_this_build": 0,
+  "g3": "NO_GO",
+  "input_sha256": {
+    "dev": "7869c17378f23cc0ebf5ebc2932f414999ec6db8d8f3074a729e15bf9ee29462",
+    "train": "ba267cd227359e6803eee523d65de2f97de33b92d1a9067afc4503eb9587c863"
+  },
+  "key_label_status": "PROPOSED_ONLY",
+  "kind": "EVIDENCE_INVENTORY_ONLY",
+  "labels_sha256": "caf5de7c75d27f05af1d3a36cd45b5e20fd4cf09fcc6c87d43ec6abefda1f459",
+  "missing_in_examined_inputs": [
+    "governance/TEAM_PROTOCOL_LOCK_v1.1.json (signed)",
+    "governance/key_labels_approval_v1.1.json (approved)",
+    "G2 release acceptance",
+    "results/gate_approval.json (3 confirmations)",
+    "scripts/verify_gate.py",
+    "scripts/prepare_gate_approval.py",
+    "scripts/run_e0_9runs.sh",
+    "E0_CONFIG_PARITY_CHECK.csv",
+    "package_manifest.json (training release)"
+  ],
+  "models": {
+    "bert": {
+      "archived_sample": 120,
+      "candidate_bio_changes": 0,
+      "candidate_failures": 13,
+      "g0_recorded": "PASS",
+      "g2_archived": "NO_GO_REVIEW_FAILURES",
+      "historical_revision": "5532cc56f74641d4bb33641f5c76a55d11f846e0"
+    },
+    "roberta": {
+      "archived_sample": 120,
+      "candidate_bio_changes": 0,
+      "candidate_failures": 0,
+      "g0_recorded": "PASS",
+      "g2_archived": "NO_GO_REVIEW_FAILURES",
+      "historical_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b"
+    },
+    "securebert": {
+      "archived_sample": 120,
+      "candidate_bio_changes": 39,
+      "candidate_failures": 0,
+      "g0_recorded": "PASS",
+      "g2_archived": "NO_GO_REVIEW_FAILURES",
+      "historical_revision": "dfd18e09f1a0e7b660b2a3fcf4030252c3e08dfa"
+    }
+  },
+  "original_verify_gate": "NOT_RUN_UNAVAILABLE",
+  "proposed_key_labels": [
+    "threat-actor",
+    "identity",
+    "attack-pattern",
+    "vulnerability",
+    "malware",
+    "tool",
+    "file",
+    "indicator"
+  ],
+  "protocol": "T2-N2-2026-11-10-v1.1",
+  "protocol_approval_roles": [
+    "person1_lead",
+    "person3_interface"
+  ],
+  "scorer_sha256": "b7d164107b2f997772dcdf236a4a7d8182244b5842bfe1a234a062a7cee1a4a6",
+  "verified_source": "956c7e41cf6fc7d157ca6c7b44bf4edf5b40790eb9260b2060fe9381acde22ba"
+}

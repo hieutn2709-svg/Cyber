@@ -1,0 +1,220 @@
+[
+  {
+    "encoder": "roberta",
+    "split": "train",
+    "sentence_key": "APTNER:7295",
+    "windows": 1,
+    "left": [
+      99,
+      101
+    ],
+    "right": [
+      100,
+      101
+    ],
+    "ordinals": [
+      [
+        37
+      ],
+      [
+        38
+      ]
+    ],
+    "shared_windows": [
+      0
+    ],
+    "affected_labels": [
+      "file"
+    ]
+  },
+  {
+    "encoder": "roberta",
+    "split": "train",
+    "sentence_key": "APTNER:7295",
+    "windows": 1,
+    "left": [
+      123,
+      125
+    ],
+    "right": [
+      124,
+      125
+    ],
+    "ordinals": [
+      [
+        62
+      ],
+      [
+        63
+      ]
+    ],
+    "shared_windows": [
+      0
+    ],
+    "affected_labels": [
+      "file"
+    ]
+  },
+  {
+    "encoder": "roberta",
+    "split": "train",
+    "sentence_key": "CyNER:3438",
+    "windows": 1,
+    "left": [
+      95,
+      96
+    ],
+    "right": [
+      95,
+      97
+    ],
+    "ordinals": [
+      [
+        16,
+        17
+      ],
+      [
+        18
+      ]
+    ],
+    "shared_windows": [
+      0
+    ],
+    "affected_labels": []
+  },
+  {
+    "encoder": "roberta",
+    "split": "train",
+    "sentence_key": "CyNER:3438",
+    "windows": 1,
+    "left": [
+      95,
+      97
+    ],
+    "right": [
+      96,
+      97
+    ],
+    "ordinals": [
+      [
+        18
+      ],
+      [
+        19,
+        20
+      ]
+    ],
+    "shared_windows": [
+      0
+    ],
+    "affected_labels": []
+  },
+  {
+    "encoder": "roberta",
+    "split": "train",
+    "sentence_key": "DNRTI:5720",
+    "windows": 1,
+    "left": [
+      114,
+      116
+    ],
+    "right": [
+      115,
+      116
+    ],
+    "ordinals": [
+      [
+        20
+      ],
+      [
+        21
+      ]
+    ],
+    "shared_windows": [
+      0
+    ],
+    "affected_labels": []
+  },
+  {
+    "encoder": "roberta",
+    "split": "train",
+    "sentence_key": "DNRTI:5720",
+    "windows": 1,
+    "left": [
+      116,
+      118
+    ],
+    "right": [
+      117,
+      118
+    ],
+    "ordinals": [
+      [
+        22
+      ],
+      [
+        23
+      ]
+    ],
+    "shared_windows": [
+      0
+    ],
+    "affected_labels": []
+  },
+  {
+    "encoder": "securebert",
+    "split": "train",
+    "sentence_key": "APTNER:7295",
+    "windows": 1,
+    "left": [
+      99,
+      101
+    ],
+    "right": [
+      100,
+      101
+    ],
+    "ordinals": [
+      [
+        34
+      ],
+      [
+        35
+      ]
+    ],
+    "shared_windows": [
+      0
+    ],
+    "affected_labels": [
+      "file"
+    ]
+  },
+  {
+    "encoder": "securebert",
+    "split": "train",
+    "sentence_key": "APTNER:7295",
+    "windows": 1,
+    "left": [
+      123,
+      125
+    ],
+    "right": [
+      124,
+      125
+    ],
+    "ordinals": [
+      [
+        52
+      ],
+      [
+        53
+      ]
+    ],
+    "shared_windows": [
+      0
+    ],
+    "affected_labels": [
+      "file"
+    ]
+  }
+]

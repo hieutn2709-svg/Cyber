@@ -1,0 +1,5 @@
+﻿seed,status,steps_run,stop_reason,best_step,spacy_dev_ENTS_F,dev_P,dev_R,dev_micro_F1,dev_macro_F1,dev_tp,dev_fp,dev_fn,testcase_micro_F1_diag,testcase_macro_F1_diag,seconds
+1,COMPLETED,14400,patience,11400,63.93,67.55,60.68,63.93,39.56,3252,1562,2107,30.72,17.04,1998.0
+42,COMPLETED,18600,patience,15600,64.23,66.51,62.1,64.23,37.69,3328,1676,2031,31.08,17.07,2635.1
+2026,COMPLETED,19400,patience,16400,64.3,66.49,62.25,64.3,39.63,3336,1681,2023,28.76,15.44,2799.9
+mean±std over 3 completed seed(s),,,,,64.15±0.20,66.85±0.61,61.68±0.87,64.15±0.20,38.96±1.10

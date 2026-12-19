@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "dev_sentences": 24,
+      "evaluator_counts_valid": true,
+      "identical_after_reload": true,
+      "loss_decreased": true,
+      "multi_window_dev": 5,
+      "tokenizer": "roberta",
+      "train_windows": 96
+    },
+    {
+      "dev_sentences": 24,
+      "evaluator_counts_valid": true,
+      "identical_after_reload": true,
+      "loss_decreased": true,
+      "multi_window_dev": 5,
+      "tokenizer": "bert",
+      "train_windows": 96
+    },
+    {
+      "dev_sentences": 24,
+      "evaluator_counts_valid": true,
+      "identical_after_reload": true,
+      "loss_decreased": true,
+      "multi_window_dev": 5,
+      "tokenizer": "securebert",
+      "train_windows": 96
+    }
+  ],
+  "encoders_loaded": false,
+  "fixture": "NUMPY_HASH_SOFTMAX_ONLY",
+  "release": "cbbc66a7dbff189859b7bad89b1d543d0f9c3f92b6f76600b4f0f0368b5cd346",
+  "research_metrics": false,
+  "status": "PASS"
+}

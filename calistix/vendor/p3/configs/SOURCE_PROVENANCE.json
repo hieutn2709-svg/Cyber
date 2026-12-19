@@ -1,0 +1,97 @@
+{
+  "trainer_b_archive": "P2_G2R_E0_INTEGRATED_TRAINER_F1F2_PRE_G3_20261124.zip",
+  "trainer_b_sha256": "1d728f828210c5e5c2abe71514fe18e53d38c3399a932d16aee9579eeec2f966",
+  "decoder_files": {
+    "p3_integration/vendor/global_token_identity.py": {
+      "source": "scripts/global_token_identity.py",
+      "original_sha256": "6b62a2f35128f1d13bfc9bb1ce15bac3fbef7320def8422afb3cf72ea1d64cbb",
+      "packaged_sha256": "6b62a2f35128f1d13bfc9bb1ce15bac3fbef7320def8422afb3cf72ea1d64cbb",
+      "change": "none"
+    },
+    "p3_integration/vendor/dual_offset_contract.py": {
+      "source": "scripts/dual_offset_contract.py",
+      "original_sha256": "fd2f6f726883bff3a8081ef6ee29a9e2caea798fb1f9f823994553b56b9d8303",
+      "packaged_sha256": "56503bb464dcb22f0894257b8b4c27e6f5271d386a8dafe690ed7ed4f0186d92",
+      "change": "relative imports only"
+    },
+    "p3_integration/vendor/effective_offset_trim.py": {
+      "source": "scripts/effective_offset_trim.py",
+      "original_sha256": "aee74bbd6aa7615335bfca8f2e3386c512ca9bc565ac13f2f84bc6789e8f86ab",
+      "packaged_sha256": "aee74bbd6aa7615335bfca8f2e3386c512ca9bc565ac13f2f84bc6789e8f86ab",
+      "change": "none"
+    },
+    "p3_integration/vendor/offset_contract.py": {
+      "source": "scripts/offset_contract.py",
+      "original_sha256": "e9b3bb95d8aea8af93eff9997ed4a5adbc753d2474d545bc1bcbe0d7ff6d876b",
+      "packaged_sha256": "e9b3bb95d8aea8af93eff9997ed4a5adbc753d2474d545bc1bcbe0d7ff6d876b",
+      "change": "none"
+    },
+    "p3_integration/vendor/bio_offsets.py": {
+      "source": "scripts/bio_offsets.py",
+      "original_sha256": "3ccce5255c94291bf7258b6bd3b3cfb5904c1801e0102d4464dae90d487a0a35",
+      "packaged_sha256": "3ccce5255c94291bf7258b6bd3b3cfb5904c1801e0102d4464dae90d487a0a35",
+      "change": "none"
+    },
+    "p3_integration/vendor/decoder_roberta.py": {
+      "source": "scripts/decoder_roberta.py",
+      "original_sha256": "6343931aa125096efad6e666bc0304bb85167eda9e3b90911484f6c0cd2bbc5a",
+      "packaged_sha256": "cc914a86c273c2537985a79308572bbe62886b7c32e82365e3b06884a3b9a3b2",
+      "change": "relative imports only"
+    },
+    "p3_integration/vendor/decoder_securebert.py": {
+      "source": "scripts/decoder_securebert.py",
+      "original_sha256": "9527b7e250100d888209bf03a9e00cad5df6c3a1e507375c9900c7f8749b1a98",
+      "packaged_sha256": "9527b7e250100d888209bf03a9e00cad5df6c3a1e507375c9900c7f8749b1a98",
+      "change": "none"
+    },
+    "p3_integration/vendor/aligner_research.py": {
+      "source": "scripts/aligner_research.py",
+      "original_sha256": "fa522fd98d20cf87ac0034a88b83afacb9a73707677935a8ad97591e1380b63a",
+      "packaged_sha256": "fa522fd98d20cf87ac0034a88b83afacb9a73707677935a8ad97591e1380b63a",
+      "change": "none"
+    },
+    "p3_integration/vendor/decoded_span_audit.py": {
+      "source": "scripts/decoded_span_audit.py",
+      "original_sha256": "ab2cc4dad2e5d7bd075422314508a51aa1e91d183d2caa4a8b38b6c677f3b41d",
+      "packaged_sha256": "7afcb02cad09dba0458e2dbdb5c5d6d6228ced18ed998717ee297dee75d0d7f9",
+      "change": "relative imports only"
+    },
+    "configs/labels.json": {
+      "source": "configs/labels.json",
+      "original_sha256": "caf5de7c75d27f05af1d3a36cd45b5e20fd4cf09fcc6c87d43ec6abefda1f459",
+      "packaged_sha256": "caf5de7c75d27f05af1d3a36cd45b5e20fd4cf09fcc6c87d43ec6abefda1f459",
+      "change": "none"
+    },
+    "configs/transformer_protocol.json": {
+      "source": "configs/transformer_protocol.json",
+      "original_sha256": "956c7e41cf6fc7d157ca6c7b44bf4edf5b40790eb9260b2060fe9381acde22ba",
+      "packaged_sha256": "956c7e41cf6fc7d157ca6c7b44bf4edf5b40790eb9260b2060fe9381acde22ba",
+      "change": "none"
+    },
+    "p3_integration/vendor/tier2_eval_independent.py": {
+      "source": "evaluator/tier2_eval_independent.py",
+      "original_sha256": "b7d164107b2f997772dcdf236a4a7d8182244b5842bfe1a234a062a7cee1a4a6",
+      "packaged_sha256": "b7d164107b2f997772dcdf236a4a7d8182244b5842bfe1a234a062a7cee1a4a6",
+      "change": "none"
+    }
+  },
+  "spacy_source_archive": "CTI_Pentad_Tier2_Unified_Research_v1_20261118.zip",
+  "spacy_source_sha256": "980d198800f76e61a264ee54ea8ac379abad8e4e339431ac05d66a23d05c337f",
+  "spacy_files": {
+    "metrics_SOURCE.json": "159b099c3a08da11dc21ec5a0ad0daf90f038a3ac5e80e36e9adcaee3e06f8e1",
+    "model-best/config.cfg": "03310b2f3dd91d2e85f5ee6ef7b096248f927ec585eac1273c1b62028d5403b9",
+    "model-best/meta.json": "ade54fc8bd357a9b690e5fd172331b2aaf871af0c7d4b1972edade7f047e8a5f",
+    "model-best/ner/cfg": "a7172edadafba9f472e9ac0f2660eec04b6405e471be9e20267b79c67288d22d",
+    "model-best/ner/model": "8cb10c41534ef7232be6ad7cec0f051d0c93e119334f2bcf3ffda1bd96c5a0e9",
+    "model-best/ner/moves": "6e415843873ba78368b325ea850c19597eb1dda3637ba078d8014a183641f441",
+    "model-best/tok2vec/cfg": "f8a5a26e3056eb6fb06deeb3dbccfd88ae74900200c98c70b5966bbb7ec9d4de",
+    "model-best/tok2vec/model": "16a39760dfccac3bf13fc2a5b0188f4b3b09ac625d3cc550628479d15a08f0e4",
+    "model-best/tokenizer": "b014e8bba4958b120af2d0c1c63eabb7c00379f2bacaf10df7c5325efd2ea467",
+    "model-best/vocab/key2row": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+    "model-best/vocab/lookups.bin": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+    "model-best/vocab/strings.json": "c07e28dab54fdcb8041880f34e3087241be29681e63c6c7a5e50eca68b8dc203",
+    "model-best/vocab/vectors": "14772b683e726436d5948ad3fff2b43d036ef2ebbe3458aafed6004e05a40706",
+    "model-best/vocab/vectors.cfg": "ff4359091952c8cd16f1f0482f5770fb82d1707368d5cca3c46aa501f552e3c5",
+    "run_info_SOURCE.json": "53e2c95bebc64fa8116931dbef60cf5ff4317c7d91ddc3e741e5023495b4359e"
+  }
+}

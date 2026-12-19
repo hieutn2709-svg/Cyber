@@ -1,0 +1,11 @@
+encoder,split,variant,rows,windows,multi_window_rows,mentions,collisions,bio_mismatches,supervised_tokens,missing,extra_including_duplicates,repeated_outputs,exact_rows,wrong_owner,without_exact_window,multiple_exact_windows,other_hits,unmasked_other_hits
+roberta,train,candidate,14103,14112,5,28912,0,0,435428,0,0,0,14103,0,0,65,613,0
+roberta,dev,candidate,1385,1454,15,5359,0,0,81032,0,0,0,1385,0,0,815,2031,0
+bert,train,candidate,14103,14114,6,28912,0,0,477415,10,0,0,14095,0,10,81,802,0
+bert,train,shadow_extension,14103,14114,6,28912,0,0,477452,0,0,0,14103,0,0,83,765,0
+bert,dev,candidate,1385,1460,15,5359,0,0,88105,3,0,0,1384,0,3,788,2283,0
+bert,dev,shadow_extension,1385,1460,15,5359,0,0,88112,0,0,0,1385,0,0,789,2276,0
+securebert,train,candidate,14103,14112,5,28912,0,0,438652,0,0,0,14103,0,0,70,579,0
+securebert,train,mask_space,14103,14112,5,28912,0,0,438625,0,0,0,14103,0,0,70,579,0
+securebert,dev,candidate,1385,1454,15,5359,0,0,81831,0,0,0,1385,0,0,779,2043,0
+securebert,dev,mask_space,1385,1454,15,5359,0,0,81819,0,0,0,1385,0,0,779,2043,0

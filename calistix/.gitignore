@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+assets/
+work/
+*.safetensors
+*.pt
+*.bin

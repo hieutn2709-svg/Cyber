@@ -1,0 +1,5 @@
+work/
+__pycache__/
+*.pt
+*.zip
+*.safetensors

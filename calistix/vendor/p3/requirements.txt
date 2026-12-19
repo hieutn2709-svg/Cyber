@@ -1,0 +1,5 @@
+# Versions tested locally; Python 3.13. No network/model download at runtime.
+numpy==2.3.5
+spacy==3.8.11
+pytest>=8,<10
+# Optional local tokenizer/model adapter uses caller-supplied environment; no pretrained weights bundled.

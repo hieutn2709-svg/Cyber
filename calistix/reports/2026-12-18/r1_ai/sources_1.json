@@ -1,0 +1,35 @@
+{
+  "agent": "AI-S1",
+  "pairs": [
+    {
+      "a": "A02",
+      "b": "A05",
+      "vote": "LINK",
+      "reason": "Hai bài Intel 471 ngày 28/7 và 9/9/2021 cùng thuật lại bước ngoặt của Babuk cuối tháng 4 và việc công cụ tạo mẫu được công bố sau đó. A05 còn phân tích riêng sự hình thành Groove."
+    },
+    {
+      "a": "A02",
+      "b": "A12",
+      "vote": "LINK",
+      "reason": "Intel 471 (28/7) ghi nhận công cụ tạo mẫu Babuk xuất hiện công khai trong tháng 6/2021. Lab52 (5/7) kiểm tra chính vụ rò rỉ tuần trước đó. Hai nguồn độc lập cùng mô tả một sự kiện."
+    },
+    {
+      "a": "A05",
+      "b": "A12",
+      "vote": "LINK",
+      "reason": "Mục Babuk’s Fallout của A05 và phần mở đầu A12 cùng đặt vụ công bố công cụ tạo mẫu sau khi Babuk đổi mô hình hoạt động. A05 tách riêng vụ công bố mã nguồn ngày 3/9/2021."
+    },
+    {
+      "a": "A16",
+      "b": "A20",
+      "vote": "DISTINCT",
+      "reason": "A16 ghi nhận đợt Squid Game ngày 27/10/2021. A20 xác định đợt lễ hội bắt đầu ngày 24/11 và dẫn A16 dưới cụm “other campaigns”. Cùng Proofpoint và TA575 nhưng là hai đợt khác nhau."
+    },
+    {
+      "a": "A24",
+      "b": "A25",
+      "vote": "LINK",
+      "reason": "Hai bài QuoIntelligence cùng nhắc đến chiến dịch ReconHellcat mà hãng phát hiện tháng 8/2020. Trong đoạn mô tả chính chiến dịch này, A25 dẫn trực tiếp đến A24."
+    }
+  ]
+}

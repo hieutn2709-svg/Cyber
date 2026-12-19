@@ -1,0 +1,92 @@
+{
+  "scope": "CANDIDATES_ONLY",
+  "label_access": false,
+  "evaluated": false,
+  "upstream_commit": "d510b6949e1938d47c93a43eedd562dc538439dc",
+  "pairs": [
+    {
+      "report_a": "A13",
+      "report_b": "A14",
+      "common10": 59,
+      "common20": 45
+    },
+    {
+      "report_a": "A13",
+      "report_b": "A15",
+      "common10": 65,
+      "common20": 45
+    },
+    {
+      "report_a": "A14",
+      "report_b": "A15",
+      "common10": 70,
+      "common20": 45
+    },
+    {
+      "report_a": "A15",
+      "report_b": "A27",
+      "common10": 3,
+      "common20": 0
+    },
+    {
+      "report_a": "A16",
+      "report_b": "A20",
+      "common10": 1,
+      "common20": 0
+    },
+    {
+      "report_a": "A24",
+      "report_b": "A25",
+      "common10": 4,
+      "common20": 0
+    },
+    {
+      "report_a": "A24",
+      "report_b": "A26",
+      "common10": 73,
+      "common20": 62
+    },
+    {
+      "report_a": "A24",
+      "report_b": "A27",
+      "common10": 1,
+      "common20": 0
+    },
+    {
+      "report_a": "A25",
+      "report_b": "A26",
+      "common10": 2,
+      "common20": 0
+    },
+    {
+      "report_a": "A25",
+      "report_b": "A27",
+      "common10": 1,
+      "common20": 0
+    },
+    {
+      "report_a": "A26",
+      "report_b": "A27",
+      "common10": 1,
+      "common20": 0
+    },
+    {
+      "report_a": "A28",
+      "report_b": "A29",
+      "common10": 8,
+      "common20": 0
+    },
+    {
+      "report_a": "A28",
+      "report_b": "A31",
+      "common10": 8,
+      "common20": 0
+    },
+    {
+      "report_a": "A29",
+      "report_b": "A31",
+      "common10": 8,
+      "common20": 0
+    }
+  ]
+}

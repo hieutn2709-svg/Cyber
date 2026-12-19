@@ -1,0 +1,19 @@
+{
+  "clean_extract": true,
+  "concurrent_lock_blocked": true,
+  "e0_runs": 0,
+  "formal_g0": "NOT_RUN",
+  "formal_g1_g2": "NOT_RUN",
+  "g3": "NO_GO",
+  "matrix_match_rows": 9,
+  "naive_timestamp_blocked": true,
+  "pending_direct_run_blocked": true,
+  "pending_preparation_blocked": true,
+  "pending_shell_exit": 2,
+  "prior_counts_matched": 6,
+  "private_zip_sha256": "de316258ed7d540e4fc02bed094c28fad51f00f2864400461d957468abb580a8",
+  "release": "cbbc66a7dbff189859b7bad89b1d543d0f9c3f92b6f76600b4f0f0368b5cd346",
+  "status": "CPU_DIAGNOSTIC_ONLY",
+  "tampered_manifest_blocked": true,
+  "traces_checked_per_encoder": 120
+}

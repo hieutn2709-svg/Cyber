@@ -1,0 +1,168 @@
+{
+  "scope": "POST_PILOT_TOKENIZER_DIAGNOSTIC_ONLY",
+  "G3": "NO_GO",
+  "official_E0": "NOT_RUN",
+  "encoder": "bert",
+  "model": "google-bert/bert-base-cased",
+  "revision": "5532cc56f74641d4bb33641f5c76a55d11f846e0",
+  "backend_serialization_sha256": "459ca653b7e142c7d10f69b39d0ac1d1b7f62317fbc1270bb6875faabf4d06ce",
+  "script_sha256": "441f5892fb34f5662f1217ec4936a9617542a61464d9b5cd8f60d148ffacc2c4",
+  "transformers": "4.57.3",
+  "tokenizers": "0.22.1",
+  "alignment": "RAW_IDENTITY_V1",
+  "files": {
+    "data/train.jsonl": "ba267cd227359e6803eee523d65de2f97de33b92d1a9067afc4503eb9587c863",
+    "data/dev.jsonl": "7869c17378f23cc0ebf5ebc2932f414999ec6db8d8f3074a729e15bf9ee29462",
+    "configs/labels.json": "caf5de7c75d27f05af1d3a36cd45b5e20fd4cf09fcc6c87d43ec6abefda1f459"
+  },
+  "max_length": 512,
+  "overlap": 128,
+  "splits": {
+    "train": {
+      "counts": {
+        "rows": 14103,
+        "windows": 14114,
+        "gold": 28912,
+        "ordinal_proof_rows": 14103,
+        "collisions": 0,
+        "legacy_offset_events": 0,
+        "pass": 28902,
+        "fail": 10
+      },
+      "issues": {
+        "NO_FULL_WINDOW": 10
+      },
+      "controls": {
+        "U+0008": 9,
+        "U+200D": 1
+      },
+      "examples": [
+        [
+          "APTNER",
+          5602,
+          1727,
+          1742,
+          "identity",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "APTNER",
+          5602,
+          1851,
+          1863,
+          "identity",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "APTNER",
+          5602,
+          1972,
+          1980,
+          "identity",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "DNRTI",
+          3344,
+          0,
+          12,
+          "threat-actor",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "DNRTI",
+          3346,
+          0,
+          4,
+          "identity",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "DNRTI",
+          3347,
+          0,
+          4,
+          "identity",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "DNRTI",
+          3574,
+          0,
+          15,
+          "identity",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "DNRTI",
+          3575,
+          0,
+          12,
+          "identity",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "DNRTI",
+          3576,
+          0,
+          8,
+          "identity",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "DNRTI",
+          5919,
+          0,
+          5,
+          "identity",
+          "NO_FULL_WINDOW"
+        ]
+      ]
+    },
+    "dev": {
+      "counts": {
+        "rows": 1385,
+        "windows": 1460,
+        "gold": 5359,
+        "ordinal_proof_rows": 1385,
+        "collisions": 0,
+        "legacy_offset_events": 0,
+        "pass": 5356,
+        "fail": 3
+      },
+      "issues": {
+        "NO_FULL_WINDOW": 3
+      },
+      "controls": {
+        "U+0008": 3
+      },
+      "examples": [
+        [
+          "APTNER",
+          5594,
+          2282,
+          2294,
+          "threat-actor",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "APTNER",
+          5594,
+          2654,
+          2658,
+          "identity",
+          "NO_FULL_WINDOW"
+        ],
+        [
+          "APTNER",
+          5594,
+          2843,
+          2847,
+          "identity",
+          "NO_FULL_WINDOW"
+        ]
+      ]
+    }
+  },
+  "seconds": 41.722
+}
